@@ -1,0 +1,705 @@
+{% extends 'base.html' %}
+{%load static%}
+{% block title %}Blog - Mtulisi Kurera | Tech Insights & Industry Trends{% endblock %}
+{% block description %}Read Mtulisi Kurera's latest insights on technology, business analysis, software development, digital marketing, and industry trends. Expert articles on Python, Django, AWS, and business strategy.{% endblock %}
+{% block keywords %}Blog, Tech Blog, Business Analysis Blog, Python Blog, Django Blog, AWS Blog, Digital Marketing Blog, Software Development Blog, Technology Insights, Industry Trends, Zimbabwe Tech Blog, Harare Developer Blog{% endblock %}
+{% block og_title %}Blog - Mtulisi Kurera | Tech Insights & Industry Trends{% endblock %}
+{% block og_description %}Read Mtulisi Kurera's latest insights on technology, business analysis, software development, digital marketing, and industry trends.{% endblock %}
+{% block twitter_title %}Blog - Mtulisi Kurera | Tech Insights{% endblock %}
+{% block twitter_description %}Read Mtulisi Kurera's latest insights on technology, business analysis, software development, digital marketing, and industry trends.{% endblock %}
+
+{% block content %}
+<!-- Enhanced Blog Hero Section -->
+<section class="blog-hero py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-8 mx-auto text-center">
+                <h1 class="display-4 fw-bold mb-4">
+                    <span class="text-gradient">Tech Insights & Industry Thoughts</span>
+                </h1>
+                <p class="lead mb-5">
+                    Explore my thoughts on Business Analysis, Full Stack Development, Product Management, 
+                    and the latest technology trends. Practical insights from real-world experience.
+                </p>
+                <div class="blog-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">25+</span>
+                        <span class="stat-label">Articles</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">5K+</span>
+                        <span class="stat-label">Readers</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">4.8</span>
+                        <span class="stat-label">Rating</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Blog Content -->
+<section class="blog-content py-5">
+    <div class="container">
+        <div class="row">
+            <!-- Main Blog Posts -->
+            <div class="col-lg-8">
+                <!-- Featured Post -->
+                {% if posts %}
+                <div class="featured-post mb-5">
+                    <div class="post-card featured">
+                        {% with featured_post=posts.0 %}
+                        <div class="post-image">
+                        {% if featured_post.featured_image %}
+                            <img src="{{ featured_post.featured_image.url }}" alt="{{ featured_post.title }}" class="img-fluid">
+                        {% else %}
+                            {% if featured_post.category == 'business-analysis' %}
+                                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=400&fit=crop&auto=format&q=80" alt="{{ featured_post.title }}" class="img-fluid">
+                            {% elif featured_post.category == 'development' %}
+                                <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800&h=400&fit=crop&auto=format&q=80" alt="{{ featured_post.title }}" class="img-fluid">
+                            {% elif featured_post.category == 'product-management' %}
+                                <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=800&h=400&fit=crop&auto=format&q=80" alt="{{ featured_post.title }}" class="img-fluid">
+                            {% elif featured_post.category == 'marketing' %}
+                                <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&h=400&fit=crop&auto=format&q=80" alt="{{ featured_post.title }}" class="img-fluid">
+                            {% elif featured_post.category == 'technology' %}
+                                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=800&h=400&fit=crop&auto=format&q=80" alt="{{ featured_post.title }}" class="img-fluid">
+                            {% else %}
+                                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=400&fit=crop&auto=format&q=80" alt="{{ featured_post.title }}" class="img-fluid">
+                            {% endif %}
+                        {% endif %}
+                            <div class="post-badge">Featured</div>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-category">{{ featured_post.get_category_display }}</span>
+                                <span class="post-date">{{ featured_post.created_at|date:"M d, Y" }}</span>
+                                <span class="post-read-time">{{ featured_post.read_time }} min read</span>
+                            </div>
+                            <h2 class="post-title">
+                                <a href="{{ featured_post.get_absolute_url }}">{{ featured_post.title }}</a>
+                            </h2>
+                            <p class="post-excerpt">
+                                {{ featured_post.excerpt|default:featured_post.content|truncatewords:30 }}
+                            </p>
+                            <div class="post-footer">
+                                <div class="post-author">
+                                    <img src="{% static 'images/profil.jpg' %}" alt="Mtulisi Kurera" class="author-avatar">
+                                    <div class="author-info">
+                                        <span class="author-name">Mtulisi Kurera</span>
+                                        <span class="author-title">Business Analyst & Developer</span>
+                                    </div>
+                                </div>
+                                <div class="post-actions">
+                                    <button class="btn btn-outline-primary btn-sm">
+                                        <i class="fas fa-eye me-1"></i>{{ featured_post.views }}
+                                    </button>
+                                    <button class="btn btn-outline-primary btn-sm">
+                                        <i class="fas fa-share me-1"></i>Share
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        {% endwith %}
+                    </div>
+                </div>
+                {% endif %}
+
+                <!-- Blog Posts Grid -->
+                <div class="blog-posts-grid">
+                    <div class="row g-4">
+                        {% for post in posts %}
+                        {% if not forloop.first %}
+                        <div class="col-md-6">
+                            <div class="post-card">
+                                <div class="post-image">
+                                    {% if post.featured_image %}
+                                        <img src="{{ post.featured_image.url }}" alt="{{ post.title }}" class="img-fluid">
+                                    {% else %}
+                                        {% if post.category == 'business-analysis' %}
+                                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=300&fit=crop&auto=format&q=80" alt="{{ post.title }}" class="img-fluid">
+                                        {% elif post.category == 'development' %}
+                                            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600&h=300&fit=crop&auto=format&q=80" alt="{{ post.title }}" class="img-fluid">
+                                        {% elif post.category == 'product-management' %}
+                                            <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=600&h=300&fit=crop&auto=format&q=80" alt="{{ post.title }}" class="img-fluid">
+                                        {% elif post.category == 'marketing' %}
+                                            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600&h=300&fit=crop&auto=format&q=80" alt="{{ post.title }}" class="img-fluid">
+                                        {% elif post.category == 'technology' %}
+                                            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=600&h=300&fit=crop&auto=format&q=80" alt="{{ post.title }}" class="img-fluid">
+                                        {% else %}
+                                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=300&fit=crop&auto=format&q=80" alt="{{ post.title }}" class="img-fluid">
+                                        {% endif %}
+                                    {% endif %}
+                                    <div class="post-category-badge">{{ post.get_category_display }}</div>
+                                </div>
+                                <div class="post-content">
+                                    <div class="post-meta">
+                                        <span class="post-date">{{ post.created_at|date:"M d, Y" }}</span>
+                                        <span class="post-read-time">{{ post.read_time }} min read</span>
+                                    </div>
+                                    <h3 class="post-title">
+                                        <a href="{{ post.get_absolute_url }}">{{ post.title }}</a>
+                                    </h3>
+                                    <p class="post-excerpt">
+                                        {{ post.excerpt|default:post.content|truncatewords:20 }}
+                                    </p>
+                                    <div class="post-footer">
+                                        <div class="post-stats">
+                                            <span><i class="fas fa-eye me-1"></i>{{ post.views }}</span>
+                                            <span><i class="fas fa-heart me-1"></i>0</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        {% endif %}
+                        {% empty %}
+                        <div class="col-12">
+                            <div class="no-posts text-center py-5">
+                                <i class="fas fa-blog fa-3x text-muted mb-3"></i>
+                                <h4>No blog posts found</h4>
+                                <p class="text-muted">Check back later for new articles!</p>
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                {% if posts.has_other_pages %}
+                <nav aria-label="Blog pagination" class="mt-5">
+                    <ul class="pagination justify-content-center">
+                        {% if posts.has_previous %}
+                        <li class="page-item">
+                            <a class="page-link" href="?page=1">&laquo; First</a>
+                        </li>
+                        <li class="page-item">
+                            <a class="page-link" href="?page={{ posts.previous_page_number }}">Previous</a>
+                        </li>
+                        {% endif %}
+                        
+                        <li class="page-item active">
+                            <span class="page-link">
+                                Page {{ posts.number }} of {{ posts.paginator.num_pages }}
+                            </span>
+                        </li>
+                        
+                        {% if posts.has_next %}
+                        <li class="page-item">
+                            <a class="page-link" href="?page={{ posts.next_page_number }}">Next</a>
+                        </li>
+                        <li class="page-item">
+                            <a class="page-link" href="?page={{ posts.paginator.num_pages }}">Last &raquo;</a>
+                        </li>
+                        {% endif %}
+                    </ul>
+                </nav>
+                {% endif %}
+            </div>
+
+            <!-- Sidebar -->
+            <div class="col-lg-4">
+                <div class="blog-sidebar">
+                    <!-- Search -->
+                    <div class="sidebar-widget">
+                        <h4>Search Articles</h4>
+                        <div class="search-box">
+                            <input type="text" class="form-control" placeholder="Search articles..." id="blog-search">
+                            <button class="btn btn-primary" onclick="searchArticles()">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Categories -->
+                    <div class="sidebar-widget">
+                        <h4>Categories</h4>
+                        <div class="category-list">
+                            <a href="{% url 'blog' %}" class="category-item {% if not current_category %}active{% endif %}">
+                                <span class="category-name">All Articles</span>
+                                <span class="category-count">{{ posts|length }}</span>
+                            </a>
+                            {% for category in categories %}
+                            <a href="{% url 'blog_category' category %}" class="category-item {% if current_category == category %}active{% endif %}">
+                                <span class="category-name">{{ category|title }}</span>
+                                <span class="category-count">{{ posts|length }}</span>
+                            </a>
+                            {% empty %}
+                            <span class="text-muted">No categories available</span>
+                            {% endfor %}
+                        </div>
+                    </div>
+
+                    <!-- Popular Posts -->
+                    <div class="sidebar-widget">
+                        <h4>Popular Articles</h4>
+                        <div class="popular-posts">
+                            {% for popular_post in popular_posts %}
+                            <div class="popular-post">
+                                <div class="post-thumbnail">
+                                    {% if popular_post.featured_image %}
+                                        <img src="{{ popular_post.featured_image.url }}" alt="{{ popular_post.title }}" class="img-fluid">
+                                    {% else %}
+                                        <img src="{% static 'images/blog-default.jpg' %}" alt="{{ popular_post.title }}" class="img-fluid">
+                                    {% endif %}
+                                </div>
+                                <div class="post-info">
+                                    <h5><a href="{{ popular_post.get_absolute_url }}">{{ popular_post.title }}</a></h5>
+                                    <div class="post-meta">
+                                        <span class="post-date">{{ popular_post.created_at|date:"M d, Y" }}</span>
+                                        <span class="post-views">{{ popular_post.views }} views</span>
+                                    </div>
+                                </div>
+                            </div>
+                            {% empty %}
+                            <div class="text-center py-3">
+                                <span class="text-muted">No popular posts yet</span>
+    </div>
+    {% endfor %}
+</div>
+                    </div>
+
+                    <!-- Newsletter Signup -->
+                    <div class="sidebar-widget newsletter-widget">
+                        <h4>Stay Updated</h4>
+                        <p>Get the latest articles and insights delivered to your inbox.</p>
+                        <form class="newsletter-form">
+                            <div class="mb-3">
+                                <input type="email" class="form-control" placeholder="Enter your email" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">
+                                <i class="fas fa-envelope me-2"></i>Subscribe
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Tags -->
+                    <div class="sidebar-widget">
+                        <h4>Popular Tags</h4>
+                        <div class="tag-cloud">
+                            <a href="#" class="tag">Python</a>
+                            <a href="#" class="tag">Django</a>
+                            <a href="#" class="tag">Flutter</a>
+                            <a href="#" class="tag">AWS</a>
+                            <a href="#" class="tag">Business Analysis</a>
+                            <a href="#" class="tag">Product Management</a>
+                            <a href="#" class="tag">Marketing</a>
+                            <a href="#" class="tag">SaaS</a>
+                            <a href="#" class="tag">ERP</a>
+                            <a href="#" class="tag">Mobile Development</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Enhanced Blog Styles */
+    .blog-hero {
+        background: var(--bg-secondary);
+        margin-top: 70px;
+    }
+
+    .blog-stats {
+        display: flex;
+        justify-content: center;
+        gap: 3rem;
+        margin-top: 2rem;
+    }
+
+    .stat-item {
+        text-align: center;
+    }
+
+    .stat-number {
+        display: block;
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: var(--primary-color);
+        font-family: 'JetBrains Mono', monospace;
+    }
+
+    .stat-label {
+        font-size: 0.9rem;
+        color: var(--text-secondary);
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    .blog-content {
+        background: var(--bg-primary);
+    }
+
+    .post-card {
+        background: var(--bg-card);
+        border: 1px solid var(--border-color);
+        border-radius: 16px;
+        overflow: hidden;
+        transition: all 0.3s ease;
+        height: 100%;
+    }
+
+    .post-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow);
+        border-color: var(--primary-color);
+    }
+
+    .post-card.featured {
+        border: 2px solid var(--primary-color);
+        box-shadow: 0 10px 30px rgba(0, 255, 136, 0.1);
+    }
+
+    .post-image {
+        position: relative;
+        height: 200px;
+        overflow: hidden;
+    }
+
+    .post-card.featured .post-image {
+        height: 300px;
+    }
+
+    .post-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.3s ease;
+    }
+
+    .post-card:hover .post-image img {
+        transform: scale(1.05);
+    }
+
+    .post-badge {
+        position: absolute;
+        top: 1rem;
+        left: 1rem;
+        background: var(--primary-color);
+        color: var(--bg-primary);
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        text-transform: uppercase;
+    }
+
+    .post-category-badge {
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        background: rgba(0, 0, 0, 0.7);
+        color: white;
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: 600;
+    }
+
+    .post-content {
+        padding: 1.5rem;
+    }
+
+    .post-meta {
+        display: flex;
+        gap: 1rem;
+        margin-bottom: 1rem;
+        font-size: 0.9rem;
+        color: var(--text-secondary);
+    }
+
+    .post-category {
+        color: var(--primary-color);
+        font-weight: 600;
+    }
+
+    .post-title {
+        margin-bottom: 1rem;
+    }
+
+    .post-title a {
+        color: var(--text-primary);
+        text-decoration: none;
+        font-size: 1.3rem;
+        font-weight: 700;
+        line-height: 1.3;
+    }
+
+    .post-title a:hover {
+        color: var(--primary-color);
+    }
+
+    .post-excerpt {
+        color: var(--text-secondary);
+        line-height: 1.6;
+        margin-bottom: 1.5rem;
+    }
+
+    .post-footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .post-author {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+    }
+
+    .author-avatar {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .author-name {
+        font-weight: 600;
+        color: var(--text-primary);
+        display: block;
+    }
+
+    .author-title {
+        font-size: 0.8rem;
+        color: var(--text-secondary);
+    }
+
+    .post-actions {
+        display: flex;
+        gap: 0.5rem;
+    }
+
+    .post-stats {
+        display: flex;
+        gap: 1rem;
+        color: var(--text-secondary);
+        font-size: 0.9rem;
+    }
+
+    .blog-sidebar {
+        position: sticky;
+        top: 100px;
+    }
+
+    .sidebar-widget {
+        background: var(--bg-card);
+        border: 1px solid var(--border-color);
+        border-radius: 16px;
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+    .sidebar-widget h4 {
+        color: var(--text-primary);
+        margin-bottom: 1.5rem;
+        font-size: 1.2rem;
+        font-weight: 700;
+    }
+
+    .search-box {
+        display: flex;
+        gap: 0.5rem;
+    }
+
+    .search-box input {
+        flex: 1;
+        background: var(--bg-secondary);
+        border: 1px solid var(--border-color);
+        color: var(--text-primary);
+    }
+
+    .category-list {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .category-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.75rem 1rem;
+        background: var(--bg-secondary);
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        text-decoration: none;
+        color: var(--text-primary);
+        transition: all 0.3s ease;
+    }
+
+    .category-item:hover,
+    .category-item.active {
+        background: var(--primary-color);
+        color: var(--bg-primary);
+        border-color: var(--primary-color);
+    }
+
+    .category-count {
+        background: rgba(255, 255, 255, 0.2);
+        padding: 0.25rem 0.5rem;
+        border-radius: 12px;
+        font-size: 0.8rem;
+        font-weight: 600;
+    }
+
+    .popular-posts {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .popular-post {
+        display: flex;
+        gap: 1rem;
+        padding-bottom: 1rem;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .popular-post:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+    }
+
+    .post-thumbnail {
+        width: 80px;
+        height: 60px;
+        border-radius: 8px;
+        overflow: hidden;
+        flex-shrink: 0;
+    }
+
+    .post-thumbnail img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .post-info h5 {
+        margin-bottom: 0.5rem;
+        font-size: 0.9rem;
+        line-height: 1.3;
+    }
+
+    .post-info h5 a {
+        color: var(--text-primary);
+        text-decoration: none;
+    }
+
+    .post-info h5 a:hover {
+        color: var(--primary-color);
+    }
+
+    .newsletter-widget {
+        background: var(--gradient);
+        color: white;
+    }
+
+    .newsletter-widget h4,
+    .newsletter-widget p {
+        color: white;
+    }
+
+    .newsletter-form input {
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        color: white;
+    }
+
+    .newsletter-form input::placeholder {
+        color: rgba(255, 255, 255, 0.7);
+    }
+
+    .tag-cloud {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    .tag {
+        background: var(--bg-secondary);
+        color: var(--text-primary);
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        text-decoration: none;
+        font-size: 0.8rem;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        border: 1px solid var(--border-color);
+    }
+
+    .tag:hover {
+        background: var(--primary-color);
+        color: var(--bg-primary);
+        border-color: var(--primary-color);
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+        .blog-stats {
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .post-footer {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .post-actions {
+            width: 100%;
+            justify-content: space-between;
+        }
+
+        .blog-sidebar {
+            position: static;
+            margin-top: 2rem;
+        }
+    }
+</style>
+
+<script>
+    // Blog functionality
+    function loadMorePosts() {
+        const button = event.target;
+        const originalText = button.innerHTML;
+        
+        button.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Loading...';
+        button.disabled = true;
+        
+        setTimeout(() => {
+            button.innerHTML = originalText;
+            button.disabled = false;
+            // In a real implementation, this would load more posts from the server
+            console.log('Loading more posts...');
+        }, 1500);
+    }
+
+    function searchArticles() {
+        const searchTerm = document.getElementById('blog-search').value;
+        if (searchTerm.trim()) {
+            console.log('Searching for:', searchTerm);
+            // In a real implementation, this would perform a search
+        }
+    }
+
+    // Newsletter subscription
+    document.addEventListener('DOMContentLoaded', function() {
+        const newsletterForm = document.querySelector('.newsletter-form');
+        if (newsletterForm) {
+            newsletterForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const email = this.querySelector('input[type="email"]').value;
+                console.log('Newsletter subscription:', email);
+                // In a real implementation, this would submit to a backend
+                alert('Thank you for subscribing! You will receive our latest articles.');
+                this.reset();
+            });
+        }
+    });
+</script>
+{% endblock %}

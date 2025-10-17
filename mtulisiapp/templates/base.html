@@ -1,0 +1,3671 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Mtulisi Kurera - Business Analyst & Full Stack Developer | Python Django AWS Expert{% endblock %}</title>
+    <meta name="description" content="{% block description %}Professional Business Analyst and Full Stack Developer with expertise in Python, Django, AWS, and digital marketing. Building enterprise solutions that drive real business impact. Based in Harare, Zimbabwe.{% endblock %}">
+    <meta name="keywords" content="{% block keywords %}Business Analyst, Full Stack Developer, Python, Django, AWS, Digital Marketing, Product Management, Python Developer, Django Developer, Business Analysis, Zimbabwe Developer, African Developer, Tech Consultant, Software Development, Web Development, Mobile Development, Flutter, Power BI, MySQL, REST API, SaaS Development, Enterprise Solutions, Harare Developer, Zimbabwe Tech{% endblock %}">
+    <meta name="author" content="Mtulisi Kurera">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow">
+    <meta name="bingbot" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="geo.region" content="ZW">
+    <meta name="geo.country" content="Zimbabwe">
+    <meta name="geo.placename" content="Harare">
+    <meta name="geo.position" content="-17.8292;31.0522">
+    <meta name="ICBM" content="-17.8292, 31.0522">
+    
+    <!-- PWA Meta Tags -->
+    <meta name="application-name" content="Mtulisi Portfolio">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Mtulisi Portfolio">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="msapplication-config" content="/static/browserconfig.xml">
+    <meta name="msapplication-TileColor" content="#00ff88">
+    <meta name="msapplication-tap-highlight" content="no">
+    <meta name="theme-color" content="#00ff88">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="{% static 'manifest.json' %}">
+    
+    <!-- Apple Touch Icons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="{% static 'images/icon-192.png' %}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{% static 'images/icon-96.png' %}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{% static 'images/icon-96.png' %}">
+    <link rel="mask-icon" href="{% static 'images/icon-192.png' %}" color="#00ff88">
+    
+    <!-- Microsoft Tiles -->
+    <meta name="msapplication-TileImage" content="{% static 'images/icon-192.png' %}">
+    <meta name="msapplication-square70x70logo" content="{% static 'images/icon-96.png' %}">
+    <meta name="msapplication-square150x150logo" content="{% static 'images/icon-192.png' %}">
+    <meta name="msapplication-wide310x150logo" content="{% static 'images/icon-192.png' %}">
+    <meta name="msapplication-square310x310logo" content="{% static 'images/icon-512.png' %}">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{% block og_title %}Mtulisi Kurera - Business Analyst & Full Stack Developer{% endblock %}">
+    <meta property="og:description" content="{% block og_description %}Professional Business Analyst and Full Stack Developer with expertise in Python, Django, AWS, and digital marketing. Building enterprise solutions that drive real business impact.{% endblock %}">
+    <meta property="og:url" content="{% block og_url %}{{ request.build_absolute_uri }}{% endblock %}">
+    <meta property="og:site_name" content="Mtulisi Kurera Portfolio">
+    <meta property="og:image" content="{% block og_image %}{{ request.scheme }}://{{ request.get_host }}{% static 'images/profil.jpg' %}{% endblock %}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Mtulisi Kurera - Professional Business Analyst and Full Stack Developer">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:updated_time" content="{% now 'c' %}">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@MtulisiKurera">
+    <meta name="twitter:creator" content="@MtulisiKurera">
+    <meta name="twitter:title" content="{% block twitter_title %}Mtulisi Kurera - Business Analyst & Full Stack Developer{% endblock %}">
+    <meta name="twitter:description" content="{% block twitter_description %}Professional Business Analyst and Full Stack Developer with expertise in Python, Django, AWS, and digital marketing.{% endblock %}">
+    <meta name="twitter:image" content="{% block twitter_image %}{{ request.scheme }}://{{ request.get_host }}{% static 'images/profil.jpg' %}{% endblock %}">
+    <meta name="twitter:image:alt" content="Mtulisi Kurera - Professional Business Analyst and Full Stack Developer">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://mtulisi.pythonanywhere.com{{ request.path }}">
+    
+    <!-- Alternate Language Tags -->
+    <link rel="alternate" hreflang="en" href="https://mtulisi.pythonanywhere.com{{ request.path }}">
+    <link rel="alternate" hreflang="x-default" href="https://mtulisi.pythonanywhere.com{{ request.path }}">
+    
+    <!-- DNS Prefetch for Performance -->
+    <link rel="dns-prefetch" href="//fonts.googleapis.com">
+    <link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="//cdn.jsdelivr.net">
+    
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    
+    <!-- SEO Files -->
+    <link rel="sitemap" type="application/xml" href="https://mtulisi.pythonanywhere.com/sitemap.xml">
+    <link rel="robots" href="https://mtulisi.pythonanywhere.com/robots.txt">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+
+    <style>
+        :root {
+            --primary-color: #00ff88;
+            --secondary-color: #ff6b6b;
+            --accent-color: #4ecdc4;
+            --text-primary: #ffffff;
+            --text-secondary: #b0b0b0;
+            --bg-primary: #0a0a0a;
+            --bg-secondary: #1a1a1a;
+            --bg-card: #2a2a2a;
+            --border-color: #333333;
+            --shadow: 0 10px 30px rgba(0, 255, 136, 0.1);
+            --gradient: linear-gradient(135deg, #00ff88, #4ecdc4, #ff6b6b);
+        }
+
+        [data-theme="light"] {
+            --text-primary: #1a1a1a;
+            --text-secondary: #666666;
+            --bg-primary: #ffffff;
+            --bg-secondary: #f8f9fa;
+            --bg-card: #ffffff;
+            --border-color: #e0e0e0;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            --primary-color: #2563eb;
+            --accent-color: #dc2626;
+            --gradient: linear-gradient(135deg, #2563eb, #dc2626);
+        }
+
+        [data-theme="dark"] {
+            --text-primary: #ffffff;
+            --text-secondary: #cccccc;
+            --bg-primary: #0a0a0a;
+            --bg-secondary: #1a1a1a;
+            --bg-card: #1a1a1a;
+            --border-color: #333333;
+            --shadow: 0 10px 30px rgba(0, 255, 136, 0.1);
+            --primary-color: #00ff88;
+            --accent-color: #ff6b6b;
+            --gradient: linear-gradient(135deg, #00ff88, #4ecdc4, #ff6b6b);
+        }
+
+        /* Light theme specific overrides */
+        [data-theme="light"] body {
+            background-color: #ffffff !important;
+        }
+
+        [data-theme="light"] .navbar {
+            background: rgba(255, 255, 255, 0.95) !important;
+            border-bottom: 1px solid #e0e0e0 !important;
+            backdrop-filter: blur(20px) !important;
+        }
+
+        [data-theme="light"] .navbar::before {
+            display: none !important;
+        }
+
+        [data-theme="light"] .navbar.scrolled {
+            background: rgba(255, 255, 255, 0.98) !important;
+            border-bottom: 1px solid #e0e0e0 !important;
+        }
+
+        [data-theme="light"] .navbar-brand {
+            background: linear-gradient(135deg, #2563eb, #dc2626) !important;
+            -webkit-background-clip: text !important;
+            -webkit-text-fill-color: transparent !important;
+            background-clip: text !important;
+        }
+
+        [data-theme="light"] .navbar-nav .nav-link {
+            color: #2563eb !important;
+            background: transparent !important;
+            -webkit-text-fill-color: #2563eb !important;
+            transition: color 0.3s ease !important;
+            outline: none !important;
+            box-shadow: none !important;
+        }
+
+        [data-theme="light"] .navbar-nav .nav-link:hover {
+            color: #dc2626 !important;
+            -webkit-text-fill-color: #dc2626 !important;
+            transform: translateY(-2px) !important;
+        }
+
+        [data-theme="light"] .navbar-nav .nav-link:active,
+        [data-theme="light"] .navbar-nav .nav-link:focus,
+        [data-theme="light"] .navbar-nav .nav-link:visited {
+            color: #2563eb !important;
+            -webkit-text-fill-color: #2563eb !important;
+            outline: none !important;
+            box-shadow: none !important;
+        }
+
+        [data-theme="light"] .theme-toggle {
+            color: #2563eb !important;
+        }
+
+        [data-theme="light"] .theme-toggle:hover {
+            background: linear-gradient(135deg, #2563eb, #dc2626) !important;
+            color: #ffffff !important;
+        }
+
+        [data-theme="light"] .btn-primary {
+            background: linear-gradient(135deg, #2563eb, #dc2626) !important;
+            border: none !important;
+            color: #ffffff !important;
+        }
+
+        [data-theme="light"] .btn-primary:hover {
+            background: linear-gradient(135deg, #1d4ed8, #b91c1c) !important;
+            transform: translateY(-2px) !important;
+            box-shadow: 0 8px 25px rgba(37, 99, 235, 0.3) !important;
+        }
+
+        [data-theme="light"] .btn-outline-primary {
+            background: transparent !important;
+            border: 2px solid #2563eb !important;
+            color: #2563eb !important;
+            transition: all 0.3s ease !important;
+        }
+
+        [data-theme="light"] .btn-outline-primary:hover {
+            background: linear-gradient(135deg, #2563eb, #dc2626) !important;
+            border-color: transparent !important;
+            color: #ffffff !important;
+            transform: translateY(-2px) !important;
+            box-shadow: 0 8px 25px rgba(37, 99, 235, 0.3) !important;
+        }
+
+        [data-theme="light"] .btn-outline-primary:active,
+        [data-theme="light"] .btn-outline-primary:focus {
+            background: linear-gradient(135deg, #2563eb, #dc2626) !important;
+            border-color: transparent !important;
+            color: #ffffff !important;
+        }
+
+        /* Dark theme buttons */
+        [data-theme="dark"] .btn-primary {
+            background: var(--gradient) !important;
+            border: none !important;
+            color: #ffffff !important;
+        }
+
+        [data-theme="dark"] .btn-primary:hover {
+            background: linear-gradient(135deg, #00cc6a, #3bb5ad, #e55a5a) !important;
+            transform: translateY(-2px) !important;
+            box-shadow: 0 8px 25px rgba(0, 255, 136, 0.3) !important;
+        }
+
+        [data-theme="dark"] .btn-outline-primary {
+            background: transparent !important;
+            border: 2px solid var(--primary-color) !important;
+            color: var(--primary-color) !important;
+            transition: all 0.3s ease !important;
+        }
+
+        [data-theme="dark"] .btn-outline-primary:hover {
+            background: var(--gradient) !important;
+            border-color: transparent !important;
+            color: #ffffff !important;
+            transform: translateY(-2px) !important;
+            box-shadow: 0 8px 25px rgba(0, 255, 136, 0.3) !important;
+        }
+
+        [data-theme="dark"] .btn-outline-primary:active,
+        [data-theme="dark"] .btn-outline-primary:focus {
+            background: var(--gradient) !important;
+            border-color: transparent !important;
+            color: #ffffff !important;
+        }
+
+        [data-theme="light"] .hero-section,
+        [data-theme="light"] .education-hero,
+        [data-theme="light"] .portfolio-hero,
+        [data-theme="light"] .contact-hero {
+            background: #ffffff !important;
+        }
+
+        [data-theme="light"] .terminal {
+            background: #f8f9fa !important;
+            border: 1px solid #e0e0e0 !important;
+        }
+
+        [data-theme="light"] .footer {
+            background: #f8f9fa !important;
+            border-top: 1px solid #e0e0e0 !important;
+        }
+
+        [data-theme="light"] .expertise-card,
+        [data-theme="light"] .project-showcase,
+        [data-theme="light"] .contact-info-card,
+        [data-theme="light"] .contact-form-card {
+            background: #ffffff !important;
+            border: 1px solid #e0e0e0 !important;
+        }
+
+        [data-theme="light"] h1,
+        [data-theme="light"] h2,
+        [data-theme="light"] h3,
+        [data-theme="light"] h4,
+        [data-theme="light"] h5,
+        [data-theme="light"] h6 {
+            color: #1a1a1a !important;
+        }
+
+        [data-theme="light"] .text-gradient {
+            background: linear-gradient(135deg, #2563eb, #dc2626) !important;
+            -webkit-background-clip: text !important;
+            -webkit-text-fill-color: transparent !important;
+            background-clip: text !important;
+        }
+
+        [data-theme="light"] .navbar-nav .nav-link {
+            background: linear-gradient(135deg, #2563eb, #dc2626) !important;
+            -webkit-background-clip: text !important;
+            -webkit-text-fill-color: transparent !important;
+            background-clip: text !important;
+        }
+
+        [data-theme="light"] .theme-toggle {
+            color: #2563eb !important;
+        }
+
+        [data-theme="light"] .theme-toggle:hover {
+            background: linear-gradient(135deg, #2563eb, #dc2626) !important;
+            color: #ffffff !important;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+            transition: all 0.3s ease;
+        }
+
+        /* Animated Background */
+        #particles-js {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg-secondary);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary-color);
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--accent-color);
+        }
+
+        /* Modern Navbar */
+        .navbar {
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border-color);
+            padding: 1rem 2rem;
+            transition: all 0.3s ease;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            height: 70px;
+        }
+
+        .navbar.scrolled {
+            background: rgba(10, 10, 10, 0.98);
+            box-shadow: var(--shadow);
+        }
+
+        .navbar-brand {
+            font-family: 'JetBrains Mono', monospace;
+            font-weight: 700;
+            font-size: 1.5rem;
+            background: linear-gradient(135deg, #00d4ff, #ff6b6b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            transition: all 0.3s ease;
+        }
+
+        /* Dark theme brand colors */
+        [data-theme="dark"] .navbar-brand {
+            background: linear-gradient(135deg, #00d4ff, #ff6b6b) !important;
+            -webkit-background-clip: text !important;
+            -webkit-text-fill-color: transparent !important;
+            background-clip: text !important;
+        }
+
+        .navbar-brand:hover {
+            transform: scale(1.05);
+        }
+
+        .navbar-nav .nav-link {
+            background: linear-gradient(135deg, #00d4ff, #ff6b6b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 500;
+            margin: 0 0.5rem;
+            position: relative;
+            transition: all 0.3s ease;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: none;
+            text-decoration: none;
+        }
+
+        .navbar-nav .nav-link:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.2);
+        }
+
+        .navbar-nav .nav-link.active {
+            background: linear-gradient(135deg, #00d4ff, #ff6b6b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            filter: brightness(1.3);
+        }
+
+        /* Theme Toggle Button */
+        .theme-toggle {
+            background: transparent;
+            border: none;
+            color: var(--text-primary);
+            border-radius: 0;
+            padding: 0.75rem 1rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            margin-left: 0.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+        }
+
+        .theme-toggle:hover {
+            color: var(--primary-color);
+            transform: translateY(-2px);
+        }
+
+        .theme-toggle i {
+            font-size: 1.1rem;
+        }
+
+        /* Code Terminal Effect */
+        .terminal {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 1.5rem;
+            font-family: 'JetBrains Mono', monospace;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .terminal::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--gradient);
+        }
+
+        .terminal-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .terminal-dots {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .terminal-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+
+        .terminal-dot.red { background: #ff5f56; }
+        .terminal-dot.yellow { background: #ffbd2e; }
+        .terminal-dot.green { background: #27ca3f; }
+
+        .terminal-title {
+            margin-left: 1rem;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .terminal-content {
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .code-line {
+            margin-bottom: 0.5rem;
+        }
+
+        .prompt {
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        .command {
+            color: var(--accent-color);
+        }
+
+        .output {
+            color: var(--text-primary);
+        }
+
+        /* Simple typing animation */
+        #typed-headline {
+            color: var(--primary-color);
+            font-weight: 600;
+            display: inline-block;
+            min-height: 1.5em;
+            line-height: 1.5;
+            white-space: nowrap;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            padding: 120px 0 80px;
+            position: relative;
+            overflow: hidden;
+            margin-top: 70px;
+        }
+
+        .text-gradient {
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-stats {
+            margin: 2rem 0;
+        }
+
+        .stat-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--gradient);
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+
+        .stat-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin-top: 0.5rem;
+        }
+
+        /* Profile Image */
+        .profile-container {
+            position: relative;
+            display: inline-block;
+        }
+
+        .profile-image {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--primary-color);
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+        }
+
+        .profile-image:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 40px rgba(0, 255, 136, 0.3);
+        }
+
+        .floating-elements {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            pointer-events: none;
+        }
+
+        .floating-icon {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            background: var(--bg-card);
+            border: 2px solid var(--primary-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            animation: float 3s ease-in-out infinite;
+            animation-delay: var(--delay);
+            box-shadow: var(--shadow);
+        }
+
+        .floating-icon:nth-child(1) { top: 10%; right: 10%; }
+        .floating-icon:nth-child(2) { top: 20%; left: 10%; }
+        .floating-icon:nth-child(3) { bottom: 20%; right: 20%; }
+        .floating-icon:nth-child(4) { bottom: 10%; left: 20%; }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        /* Buttons */
+        .btn-primary {
+            background: var(--gradient);
+            border: none;
+            border-radius: 50px;
+            padding: 0.75rem 2rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s;
+        }
+
+        .btn-primary:hover::before {
+            left: 100%;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+
+        .btn-outline-primary {
+            border: 2px solid var(--primary-color);
+            color: var(--primary-color);
+            background: transparent;
+            border-radius: 50px;
+            padding: 0.75rem 2rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-outline-primary:hover {
+            background: var(--primary-color);
+            color: var(--bg-primary);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+
+        /* Professional Expertise Styles */
+        .professional-expertise {
+            background: var(--bg-secondary);
+        }
+
+        .expertise-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .expertise-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gradient);
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+
+        .expertise-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .expertise-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow);
+        }
+
+        .expertise-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            margin: 0 auto 1.5rem;
+        }
+
+        .expertise-card h4 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+        }
+
+        .expertise-card p {
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .expertise-metrics {
+            display: flex;
+            justify-content: space-around;
+            gap: 1rem;
+        }
+
+        .expertise-metrics .metric {
+            background: var(--bg-secondary);
+            color: var(--primary-color);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            font-family: 'JetBrains Mono', monospace;
+            border: 1px solid var(--border-color);
+        }
+
+        /* Live Projects Showcase */
+        .live-projects-showcase {
+            background: var(--bg-primary);
+        }
+
+        .project-showcase {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+
+        .project-showcase:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .project-showcase .project-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .project-showcase .project-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: white;
+            margin-right: 1rem;
+        }
+
+        .project-showcase .project-info {
+            flex: 1;
+        }
+
+        .project-showcase .project-info h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .project-url {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin: 0;
+        }
+
+        .project-url a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .project-url a:hover {
+            color: var(--accent-color);
+        }
+
+        .project-status {
+            margin-left: auto;
+        }
+
+        .status-badge {
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .status-badge.live {
+            background: #00ff88;
+            color: #000;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+
+        .project-description p {
+            color: var(--text-secondary);
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .project-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .tech-tag {
+            background: var(--bg-secondary);
+            color: var(--accent-color);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            border: 1px solid var(--border-color);
+        }
+
+        /* Portfolio Styles */
+        .portfolio-hero {
+            padding: 120px 0 80px;
+            text-align: center;
+            margin-top: 70px;
+        }
+
+        .professional-roles {
+            background: var(--bg-secondary);
+        }
+
+        .role-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            height: 100%;
+        }
+
+        .role-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gradient);
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+
+        .role-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .role-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow);
+        }
+
+        .role-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2rem;
+            color: white;
+        }
+
+        .role-card h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        .role-card p {
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .role-skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+            justify-content: center;
+        }
+
+        .skill-tag {
+            background: var(--bg-secondary);
+            color: var(--primary-color);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            border: 1px solid var(--border-color);
+        }
+
+        .role-metrics {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 1.5rem;
+        }
+
+        .metric {
+            text-align: center;
+        }
+
+        .metric-value {
+            display: block;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        .metric-label {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+
+        /* Project Cards */
+        .project-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .project-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .project-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: white;
+            margin-right: 1rem;
+        }
+
+        .project-title h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 0.25rem;
+        }
+
+        .project-subtitle {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin: 0;
+        }
+
+        .project-description {
+            color: var(--text-secondary);
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .project-features {
+            margin-bottom: 1.5rem;
+        }
+
+        .feature {
+            display: flex;
+            align-items: center;
+            margin-bottom: 0.75rem;
+        }
+
+        .feature i {
+            color: var(--primary-color);
+            margin-right: 0.75rem;
+            font-size: 0.9rem;
+        }
+
+        .feature span {
+            color: var(--text-primary);
+            font-size: 0.9rem;
+        }
+
+        .project-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .tech-tag {
+            background: var(--bg-secondary);
+            color: var(--accent-color);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            border: 1px solid var(--border-color);
+        }
+
+        .project-metrics {
+            display: flex;
+            justify-content: space-around;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .metric-item {
+            text-align: center;
+        }
+
+        .metric-number {
+            display: block;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        .metric-text {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+
+        /* Skills Showcase */
+        .skill-category {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .skill-category:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .skill-category-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .skill-category-header i {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-right: 1rem;
+        }
+
+        .skill-category-header h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin: 0;
+        }
+
+        .skill-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .skill-name {
+            display: block;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .skill-bar {
+            height: 8px;
+            background: var(--bg-secondary);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .skill-progress {
+            height: 100%;
+            background: var(--gradient);
+            border-radius: 4px;
+            transition: width 1s ease;
+        }
+
+        /* Education Page Styles */
+        .education-hero {
+            padding: 120px 0 80px;
+            text-align: center;
+            margin-top: 70px;
+        }
+
+        .academic-excellence {
+            background: var(--bg-secondary);
+        }
+
+        .achievement-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 2.5rem;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .achievement-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gradient);
+        }
+
+        .achievement-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .achievement-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .achievement-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            margin-right: 1.5rem;
+        }
+
+        .achievement-title h3 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .achievement-subtitle {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            margin: 0;
+        }
+
+        .achievement-badge {
+            background: var(--gradient);
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .achievement-badge::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            animation: shimmer 2s infinite;
+        }
+
+        @keyframes shimmer {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        .badge-text {
+            display: block;
+            font-size: 1.5rem;
+            font-weight: 700;
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        .badge-subtitle {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        .achievement-details {
+            margin-top: 1.5rem;
+        }
+
+        .detail-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 1rem;
+            padding: 1rem;
+            background: var(--bg-secondary);
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .detail-item:hover {
+            background: var(--bg-card);
+            transform: translateX(5px);
+        }
+
+        .detail-item i {
+            color: var(--primary-color);
+            margin-right: 1rem;
+            margin-top: 0.25rem;
+            font-size: 1.1rem;
+        }
+
+        .detail-item span {
+            color: var(--text-primary);
+            line-height: 1.6;
+        }
+
+        /* Timeline Styles */
+        .education-timeline {
+            background: var(--bg-primary);
+        }
+
+        .timeline-container {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline-container::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: var(--gradient);
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 3rem;
+            width: 50%;
+            padding: 0 2rem;
+        }
+
+        .timeline-item:nth-child(odd) {
+            left: 0;
+            text-align: right;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+            text-align: left;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: var(--primary-color);
+            border: 4px solid var(--bg-primary);
+            border-radius: 50%;
+            top: 2rem;
+            z-index: 2;
+        }
+
+        .timeline-item:nth-child(odd)::before {
+            right: -10px;
+        }
+
+        .timeline-item:nth-child(even)::before {
+            left: -10px;
+        }
+
+        .timeline-item.highlight::before {
+            background: var(--gradient);
+            box-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+        }
+
+        .timeline-date {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            font-family: 'JetBrains Mono', monospace;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-content {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .timeline-content:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .timeline-content.highlight {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 20px rgba(0, 255, 136, 0.1);
+        }
+
+        .timeline-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .timeline-content h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-content p {
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+        }
+
+        .timeline-achievements {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .achievement-tag {
+            background: var(--bg-secondary);
+            color: var(--text-primary);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            border: 1px solid var(--border-color);
+        }
+
+        .achievement-tag.highlight {
+            background: var(--primary-color);
+            color: var(--bg-primary);
+            font-weight: 700;
+        }
+
+        /* Live Projects */
+        .live-projects {
+            background: var(--bg-secondary);
+        }
+
+        .project-status {
+            margin-left: auto;
+        }
+
+        .status-badge {
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .status-badge.live {
+            background: #00ff88;
+            color: #000;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+
+        .project-links {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        /* Technical Skills */
+        .skill-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .skill-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            margin: 0 auto 1.5rem;
+        }
+
+        .skill-card h4 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+        }
+
+        .skill-items {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            justify-content: center;
+        }
+
+        .skill-item {
+            background: var(--bg-secondary);
+            color: var(--text-primary);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            border: 1px solid var(--border-color);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .navbar {
+                padding: 0.5rem 1rem;
+                height: 60px;
+            }
+
+            .navbar-nav {
+                text-align: left;
+                margin-top: 1rem;
+                flex-direction: column;
+                gap: 0.5rem;
+                align-items: flex-start;
+            }
+
+            .navbar-nav .nav-link {
+                width: 100%;
+                text-align: left;
+                padding: 0.75rem 1rem;
+                margin: 0;
+                font-size: 0.9rem;
+            }
+
+            .navbar-nav .theme-toggle {
+                width: 100%;
+                text-align: left;
+                padding: 0.75rem 1rem;
+                margin: 0;
+            }
+
+            .hero-section, .education-hero, .portfolio-hero {
+                margin-top: 60px;
+                padding: 80px 0 60px;
+            }
+
+            .role-card, .project-card, .skill-category {
+                margin-bottom: 2rem;
+            }
+            
+            .role-metrics, .project-metrics {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .project-header {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .project-icon {
+                margin-right: 0;
+                margin-bottom: 1rem;
+            }
+
+            .timeline-container::before {
+                left: 2rem;
+            }
+
+            .timeline-item {
+                width: 100%;
+                left: 0 !important;
+                text-align: left !important;
+                padding-left: 4rem;
+            }
+
+            .timeline-item::before {
+                left: 1rem !important;
+                right: auto !important;
+            }
+
+            .achievement-header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .achievement-icon {
+                margin-right: 0;
+                margin-bottom: 1rem;
+            }
+
+            .project-links {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+
+        /* Contact Hero */
+        .contact-hero {
+            padding: 120px 0 80px;
+            position: relative;
+            overflow: hidden;
+            margin-top: 70px;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            padding: 80px 0;
+        }
+
+        .contact-info-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: var(--shadow);
+            height: 100%;
+        }
+
+        .contact-info-card h3 {
+            color: var(--text-primary);
+            font-weight: 600;
+            margin-bottom: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .contact-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 1rem;
+            flex-shrink: 0;
+        }
+
+        .contact-icon i {
+            color: var(--bg-primary);
+            font-size: 1.2rem;
+        }
+
+        .contact-details h5 {
+            color: var(--text-primary);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-details p {
+            color: var(--text-secondary);
+            margin: 0;
+        }
+
+        .contact-details a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-details a:hover {
+            color: var(--accent-color);
+        }
+
+        .contact-form-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: var(--shadow);
+        }
+
+        .contact-form-card h3 {
+            color: var(--text-primary);
+            font-weight: 600;
+            margin-bottom: 2rem;
+        }
+
+        .contact-form .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-form .form-label {
+            color: var(--text-primary);
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-form .form-control {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            border-radius: 8px;
+            padding: 0.75rem 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .contact-form .form-control:focus {
+            background: var(--bg-primary);
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+            color: var(--text-primary);
+        }
+
+        .contact-form textarea.form-control {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        /* Footer Styles */
+        .footer {
+            background: var(--bg-card);
+            border-top: 1px solid var(--border-color);
+            padding: 3rem 0 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer .container {
+            text-align: center;
+        }
+
+        .footer .social-icons {
+            margin-bottom: 2rem;
+        }
+
+        .footer .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 50%;
+            color: var(--text-primary);
+            font-size: 1.2rem;
+            margin: 0 0.5rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .footer .social-icons a:hover {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            color: var(--bg-primary);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        .footer .footer-links {
+            margin-bottom: 2rem;
+        }
+
+        .footer .footer-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .footer .footer-links a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Theme Selection Popup */
+        .theme-popup {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 10000;
+            backdrop-filter: blur(10px);
+        }
+
+        .theme-popup-content {
+            background: var(--bg-card);
+            border-radius: 20px;
+            padding: 2rem;
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            border: 1px solid var(--border-color);
+        }
+
+        .theme-popup-header h3 {
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+            font-size: 1.5rem;
+        }
+
+        .theme-popup-header p {
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+        }
+
+        .theme-options {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .theme-option {
+            flex: 1;
+            background: transparent;
+            border: 2px solid var(--border-color);
+            border-radius: 15px;
+            padding: 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .theme-option:hover {
+            border-color: var(--primary-color);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .theme-preview {
+            width: 100px;
+            height: 60px;
+            border-radius: 8px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .dark-preview {
+            background: #0a0a0a;
+        }
+
+        .light-preview {
+            background: #ffffff;
+        }
+
+        .preview-navbar {
+            height: 15px;
+            background: linear-gradient(135deg, #00d4ff, #ff6b6b);
+        }
+
+        .light-preview .preview-navbar {
+            background: linear-gradient(135deg, #2563eb, #dc2626);
+        }
+
+        .preview-content {
+            padding: 8px;
+            display: flex;
+            gap: 4px;
+        }
+
+        .preview-card {
+            flex: 1;
+            height: 20px;
+            background: var(--bg-secondary);
+            border-radius: 4px;
+        }
+
+        .light-preview .preview-card {
+            background: #f8f9fa;
+        }
+
+        .theme-option span {
+            font-weight: 600;
+            color: var(--text-primary);
+            font-size: 1.1rem;
+        }
+
+        .theme-option small {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .theme-popup-footer {
+            display: flex;
+            justify-content: center;
+        }
+
+        /* Site Tour Wizard */
+        .site-tour {
+            position: fixed;
+            top: 50%;
+            right: 20px;
+            transform: translateY(-50%);
+            background: var(--bg-card);
+            border-radius: 15px;
+            padding: 1.5rem;
+            max-width: 300px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            border: 1px solid var(--border-color);
+            z-index: 9999;
+            display: none;
+        }
+
+        /* Tour Connection Lines */
+        .tour-lines {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9998;
+            display: none;
+        }
+
+    .tour-line {
+        stroke-dasharray: 5, 5;
+        animation: dash 2s linear infinite;
+    }
+
+    @keyframes dash {
+        to {
+            stroke-dashoffset: -10;
+        }
+    }
+
+    /* AI Chatbot Styles */
+    .ai-chatbot {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        z-index: 10000;
+        font-family: 'Inter', sans-serif;
+    }
+
+    .chatbot-toggle {
+        width: 60px;
+        height: 60px;
+        background: var(--gradient);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        box-shadow: var(--shadow);
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .chatbot-toggle:hover {
+        transform: scale(1.1);
+        box-shadow: 0 10px 30px rgba(0, 255, 136, 0.4);
+    }
+
+    .chatbot-toggle i {
+        font-size: 1.5rem;
+        color: white;
+        animation: bounce 2s infinite;
+    }
+
+    .chatbot-text {
+        position: absolute;
+        right: 80px;
+        top: 50%;
+        transform: translateY(-50%);
+        background: var(--bg-card);
+        color: var(--text-primary);
+        padding: 0.75rem 1.5rem;
+        border-radius: 25px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        border: 1px solid var(--border-color);
+        box-shadow: var(--shadow);
+        white-space: nowrap;
+        opacity: 0;
+        transition: all 0.3s ease;
+    }
+
+    .ai-chatbot:hover .chatbot-text {
+        opacity: 1;
+        transform: translateY(-50%) translateX(-10px);
+    }
+
+    .chatbot-window {
+        position: absolute;
+        bottom: 80px;
+        right: 0;
+        width: 350px;
+        height: 500px;
+        background: var(--bg-card);
+        border: 1px solid var(--border-color);
+        border-radius: 16px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        display: none;
+        flex-direction: column;
+        overflow: hidden;
+        animation: slideUp 0.3s ease;
+    }
+
+    .chatbot-window.open {
+        display: flex;
+    }
+
+    .chatbot-window.minimized {
+        height: 60px;
+    }
+
+    @keyframes slideUp {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .chatbot-header {
+        background: var(--gradient);
+        color: white;
+        padding: 1rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .chatbot-info {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+    }
+
+    .chatbot-avatar {
+        width: 40px;
+        height: 40px;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+    }
+
+    .chatbot-details h4 {
+        margin: 0;
+        font-size: 1rem;
+        font-weight: 600;
+    }
+
+    .chatbot-status {
+        font-size: 0.8rem;
+        opacity: 0.8;
+    }
+
+    .chatbot-controls {
+        display: flex;
+        gap: 0.5rem;
+    }
+
+    .chatbot-minimize,
+    .chatbot-close {
+        width: 30px;
+        height: 30px;
+        background: rgba(255, 255, 255, 0.2);
+        border: none;
+        border-radius: 50%;
+        color: white;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease;
+    }
+
+    .chatbot-minimize:hover,
+    .chatbot-close:hover {
+        background: rgba(255, 255, 255, 0.3);
+        transform: scale(1.1);
+    }
+
+    .chatbot-messages {
+        flex: 1;
+        padding: 1rem;
+        overflow-y: auto;
+        background: var(--bg-secondary);
+    }
+
+    .chatbot-message {
+        display: flex;
+        gap: 0.75rem;
+        margin-bottom: 1rem;
+        animation: fadeInUp 0.3s ease;
+    }
+
+    .chatbot-message.user-message {
+        flex-direction: row-reverse;
+    }
+
+    .message-avatar {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.9rem;
+        flex-shrink: 0;
+    }
+
+    .bot-message .message-avatar {
+        background: var(--gradient);
+        color: white;
+    }
+
+    .user-message .message-avatar {
+        background: var(--primary-color);
+        color: white;
+    }
+
+    .message-content {
+        max-width: 80%;
+        background: var(--bg-card);
+        border: 1px solid var(--border-color);
+        border-radius: 12px;
+        padding: 0.75rem 1rem;
+        position: relative;
+    }
+
+    .user-message .message-content {
+        background: var(--primary-color);
+        color: white;
+        border-color: var(--primary-color);
+    }
+
+    .message-content p {
+        margin: 0;
+        font-size: 0.9rem;
+        line-height: 1.4;
+        color: var(--text-primary);
+    }
+
+    .bot-message .message-content p {
+        color: var(--text-primary) !important;
+    }
+
+    .user-message .message-content p {
+        color: white !important;
+    }
+
+    .message-time {
+        font-size: 0.7rem;
+        opacity: 0.6;
+        margin-top: 0.25rem;
+        display: block;
+    }
+
+    .chatbot-input {
+        background: var(--bg-card);
+        border-top: 1px solid var(--border-color);
+        padding: 1rem;
+    }
+
+    .quick-questions {
+        display: flex;
+        gap: 0.5rem;
+        margin-bottom: 0.75rem;
+        flex-wrap: wrap;
+    }
+
+    .quick-question {
+        background: var(--bg-secondary);
+        border: 1px solid var(--border-color);
+        border-radius: 20px;
+        padding: 0.5rem 1rem;
+        font-size: 0.8rem;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        color: var(--text-primary);
+    }
+
+    .quick-question:hover {
+        background: var(--primary-color);
+        color: white;
+        border-color: var(--primary-color);
+    }
+
+    .input-group {
+        display: flex;
+        gap: 0.5rem;
+        align-items: center;
+    }
+
+    #chatbot-input {
+        flex: 1;
+        background: var(--bg-secondary);
+        border: 1px solid var(--border-color);
+        border-radius: 25px;
+        padding: 0.75rem 1rem;
+        font-size: 0.9rem;
+        color: var(--text-primary);
+        outline: none;
+        transition: all 0.3s ease;
+    }
+
+    #chatbot-input:focus {
+        border-color: var(--primary-color);
+        box-shadow: 0 0 0 3px rgba(0, 255, 136, 0.1);
+    }
+
+    .chatbot-send {
+        width: 40px;
+        height: 40px;
+        background: var(--gradient);
+        border: none;
+        border-radius: 50%;
+        color: white;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease;
+    }
+
+    .chatbot-send:hover {
+        transform: scale(1.1);
+        box-shadow: 0 5px 15px rgba(0, 255, 136, 0.4);
+    }
+
+    .chatbot-send:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+        transform: none;
+    }
+
+    .typing-indicator {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.75rem 1rem;
+        background: var(--bg-card);
+        border: 1px solid var(--border-color);
+        border-radius: 12px;
+        margin-bottom: 1rem;
+    }
+
+    .typing-dots {
+        display: flex;
+        gap: 0.25rem;
+    }
+
+    .typing-dot {
+        width: 6px;
+        height: 6px;
+        background: var(--primary-color);
+        border-radius: 50%;
+        animation: typing 1.4s infinite;
+    }
+
+    .typing-dot:nth-child(2) {
+        animation-delay: 0.2s;
+    }
+
+    .typing-dot:nth-child(3) {
+        animation-delay: 0.4s;
+    }
+
+    @keyframes typing {
+        0%, 60%, 100% {
+            transform: translateY(0);
+            opacity: 0.4;
+        }
+        30% {
+            transform: translateY(-10px);
+            opacity: 1;
+        }
+    }
+
+    @keyframes bounce {
+        0%, 20%, 50%, 80%, 100% {
+            transform: translateY(0);
+        }
+        40% {
+            transform: translateY(-10px);
+        }
+        60% {
+            transform: translateY(-5px);
+        }
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+        .ai-chatbot {
+            bottom: 10px;
+            right: 10px;
+        }
+
+        .chatbot-window {
+            width: calc(100vw - 20px);
+            height: calc(100vh - 100px);
+            bottom: 80px;
+            right: 10px;
+        }
+
+        .chatbot-toggle {
+            width: 50px;
+            height: 50px;
+        }
+
+        .chatbot-toggle i {
+            font-size: 1.2rem;
+        }
+    }
+
+        .tour-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .tour-header h4 {
+            color: var(--text-primary);
+            margin: 0;
+            font-size: 1.2rem;
+        }
+
+        .tour-close {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--text-secondary);
+            cursor: pointer;
+            padding: 0;
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: all 0.3s ease;
+        }
+
+        .tour-close:hover {
+            background: var(--bg-secondary);
+            color: var(--text-primary);
+        }
+
+        .tour-step {
+            display: none;
+            text-align: center;
+        }
+
+        .tour-step.active {
+            display: block;
+        }
+
+        .tour-icon {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Tour step highlighting */
+        .tour-step.active {
+            background: rgba(0, 255, 136, 0.1);
+            border: 2px solid var(--primary-color);
+            border-radius: 10px;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            animation: pulse-glow 2s infinite;
+        }
+
+        @keyframes pulse-glow {
+            0%, 100% { 
+                box-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+            }
+            50% { 
+                box-shadow: 0 0 20px rgba(0, 255, 136, 0.6);
+            }
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-10px);
+            }
+            60% {
+                transform: translateY(-5px);
+            }
+        }
+
+        .tour-step h5 {
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .tour-step p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            line-height: 1.4;
+            margin-bottom: 1rem;
+        }
+
+        .tour-footer {
+            display: flex;
+            gap: 0.5rem;
+            justify-content: center;
+        }
+
+        .tour-footer .btn {
+            padding: 0.5rem 1rem;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .theme-options {
+                flex-direction: column;
+            }
+            
+            .site-tour {
+                right: 10px;
+                left: 10px;
+                max-width: none;
+            }
+        }
+
+        .footer p {
+            color: var(--text-secondary);
+            margin: 0;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .contact-hero {
+                margin-top: 60px;
+                padding: 80px 0 60px;
+            }
+
+            .contact-item {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .contact-icon {
+                margin-right: 0;
+                margin-bottom: 1rem;
+        }
+
+        .footer .social-icons a {
+                margin: 0 0.25rem;
+            }
+
+            .footer .footer-links a {
+                display: block;
+                margin: 0.5rem 0;
+            }
+        }
+
+        /* Hero Section */
+        .hero-section {
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+        .hero-section h1 {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #fff;
+        }
+        .hero-section p {
+            font-size: 1rem;
+            color: #aaa;
+        }
+        .hero-section .btn {
+            margin-right: 1rem;
+            padding: 0.5rem 2rem;
+            border-radius: 50px;
+            font-size: 1rem;
+            transition: background-color 0.3s ease;
+        }
+        .btn-hire {
+            background-color: #ff0000; /* Red background for hire button */
+            color: #fff;
+        }
+        .btn-contact {
+            background-color: transparent;
+            color: #ff0000; /* Red text for contact button */
+            border: 2px solid #ff0000; /* Red border for contact button */
+        }
+        .btn:hover {
+            opacity: 0.8;
+        }
+        .profile-picture {
+            border-radius: 50%;
+            overflow: hidden;
+            max-width: 200px;
+            width: 100%;
+            margin: 20px 0;
+        }
+
+        @media (min-width: 768px) {
+            .hero-section {
+                text-align: left;
+                padding: 5rem 0;
+            }
+            .hero-section h1 {
+                font-size: 3rem;
+            }
+            .profile-picture {
+                max-width: 300px;
+            }
+        }
+
+        /* Light mode chatbot text visibility fixes */
+        [data-theme="light"] .bot-message .message-content p {
+            color: #1f2937 !important;
+        }
+
+        [data-theme="light"] .bot-message .message-content {
+            background: #f9fafb !important;
+            border-color: #e5e7eb !important;
+        }
+
+        [data-theme="light"] .message-time {
+            color: #6b7280 !important;
+        }
+
+        [data-theme="light"] .chatbot-messages {
+            background: #ffffff !important;
+        }
+    </style>
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mtulisi Kurera",
+        "alternateName": "Mkeeyse",
+        "description": "Professional Business Analyst and Full Stack Developer with expertise in Python, Django, AWS, and digital marketing. Building enterprise solutions that drive real business impact.",
+        "url": "{{ request.build_absolute_uri }}",
+        "image": "{{ request.scheme }}://{{ request.get_host }}{% static 'images/profil.jpg' %}",
+        "sameAs": [
+            "https://www.linkedin.com/in/mtulisi-kurera-313461229",
+            "https://github.com/Mkeeyse",
+            "https://www.facebook.com/munyaradzikurera",
+            "https://www.instagram.com/munyaradzikurera/"
+        ],
+        "jobTitle": "Business Analyst & Full Stack Developer",
+        "worksFor": {
+            "@type": "Organization",
+            "name": "Freelance"
+        },
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Harare",
+            "addressCountry": "ZW"
+        },
+        "email": "mkeeyse@gmail.com",
+        "telephone": "+263 782 494 246",
+        "knowsAbout": [
+            "Business Analysis",
+            "Python Programming",
+            "Django Framework",
+            "AWS Cloud Services",
+            "Digital Marketing",
+            "Product Management",
+            "Flutter Development",
+            "Power BI",
+            "MySQL Database",
+            "REST API Development",
+            "SaaS Development",
+            "Enterprise Solutions"
+        ],
+        "hasCredential": {
+            "@type": "EducationalOccupationalCredential",
+            "name": "BSc Honours in Business Management Systems",
+            "credentialCategory": "degree",
+            "recognizedBy": {
+                "@type": "Organization",
+                "name": "University of Zimbabwe"
+            },
+            "dateCreated": "2024"
+        },
+        "alumniOf": {
+            "@type": "EducationalOrganization",
+            "name": "University of Zimbabwe"
+        },
+        "award": "First Class Honours",
+        "nationality": "Zimbabwean"
+    }
+    </script>
+    
+    <!-- Organization Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Mtulisi Kurera - Technical Services",
+        "description": "Professional Business Analysis, Full Stack Development, and Digital Marketing services",
+        "url": "{{ request.build_absolute_uri }}",
+        "logo": "{{ request.scheme }}://{{ request.get_host }}{% static 'images/icon-192.png' %}",
+        "image": "{{ request.scheme }}://{{ request.get_host }}{% static 'images/profil.jpg' %}",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Harare",
+            "addressCountry": "ZW"
+        },
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+263 782 494 246",
+            "contactType": "customer service",
+            "email": "mkeeyse@gmail.com"
+        },
+        "serviceType": [
+            "Business Analysis",
+            "Full Stack Development",
+            "Digital Marketing",
+            "Product Management",
+            "Technical Consulting"
+        ],
+        "areaServed": "Worldwide",
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Technical Services",
+            "itemListElement": [
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Business Analysis",
+                        "description": "Requirements gathering, process optimization, stakeholder management"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Full Stack Development",
+                        "description": "Python, Django, Flutter, AWS, REST API development"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Digital Marketing",
+                        "description": "Performance marketing, content creation, social media management"
+                    }
+                }
+            ]
+        }
+    }
+    </script>
+    
+    <!-- Website Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Mtulisi Kurera Portfolio",
+        "url": "{{ request.build_absolute_uri }}",
+        "description": "Professional portfolio showcasing Business Analysis, Full Stack Development, and Digital Marketing expertise",
+        "author": {
+            "@type": "Person",
+            "name": "Mtulisi Kurera"
+        },
+        "inLanguage": "en-US",
+        "copyrightYear": "2024",
+        "dateCreated": "2024",
+        "dateModified": "{% now 'c' %}",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "{{ request.build_absolute_uri }}?search={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+
+    {% block extra_head %}{% endblock %}
+</head>
+<body>
+    <!-- Theme Selection Popup -->
+    <div id="theme-popup" class="theme-popup">
+        <div class="theme-popup-content">
+            <div class="theme-popup-header">
+                <h3>Welcome to Mtulisi's Portfolio</h3>
+                <p>Choose your preferred theme to get started</p>
+            </div>
+            <div class="theme-options">
+                <button class="theme-option dark-theme" onclick="selectTheme('dark')">
+                    <div class="theme-preview dark-preview">
+                        <div class="preview-navbar"></div>
+                        <div class="preview-content">
+                            <div class="preview-card"></div>
+                            <div class="preview-card"></div>
+                        </div>
+                    </div>
+                    <span>Dark Mode</span>
+                    <small>Modern & Sleek</small>
+                </button>
+                <button class="theme-option light-theme" onclick="selectTheme('light')">
+                    <div class="theme-preview light-preview">
+                        <div class="preview-navbar"></div>
+                        <div class="preview-content">
+                            <div class="preview-card"></div>
+                            <div class="preview-card"></div>
+                        </div>
+                    </div>
+                    <span>Light Mode</span>
+                    <small>Clean & Professional</small>
+                </button>
+            </div>
+            <div class="theme-popup-footer">
+                <button class="btn btn-outline-secondary" onclick="skipThemeSelection()">Skip for now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Site Tour Wizard -->
+    <div id="site-tour" class="site-tour">
+        <div class="tour-content">
+            <div class="tour-header">
+                <h4>Welcome to My Portfolio!</h4>
+                <button class="tour-close" onclick="closeTour()">&times;</button>
+            </div>
+            <div class="tour-body">
+                <div class="tour-step active" id="tour-step-1" data-target="nav-education">
+                    <div class="tour-icon">🎓</div>
+                    <h5>Education Tab</h5>
+                    <p>Click here to see my First Class Honours degree and live project demonstrations</p>
+                </div>
+                <div class="tour-step" id="tour-step-2" data-target="nav-portfolio">
+                    <div class="tour-icon">💼</div>
+                    <h5>Portfolio Tab</h5>
+                    <p>Click here to view my 4 professional CVs and technical project showcases</p>
+                </div>
+                <div class="tour-step" id="tour-step-3" data-target="nav-contact">
+                    <div class="tour-icon">📧</div>
+                    <h5>Contact Tab</h5>
+                    <p>Click here to get in touch with me for collaborations and projects</p>
+                </div>
+                    <div class="tour-step" id="tour-step-4" data-target="nav-about">
+                        <div class="tour-icon">👤</div>
+                        <h5>About Section</h5>
+                        <p>Learn more about my professional background, skills, and journey</p>
+                    </div>
+                    <div class="tour-step" id="tour-step-5" data-target="nav-blog">
+                        <div class="tour-icon">📝</div>
+                        <h5>Blog Section</h5>
+                        <p>Read my latest insights on technology, business analysis, and industry trends</p>
+                    </div>
+                    <div class="tour-step" id="tour-step-6" data-target="theme-toggle">
+                        <div class="tour-icon">🌙</div>
+                        <h5>Theme Toggle</h5>
+                        <p>Switch between dark and light themes using this toggle button</p>
+                    </div>
+            </div>
+            <div class="tour-footer">
+                <button class="btn btn-primary" onclick="nextTourStep()">Next</button>
+                <button class="btn btn-outline-secondary" onclick="closeTour()">Got it!</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tour Connection Lines -->
+    <svg id="tour-lines" class="tour-lines">
+        <defs>
+            <pattern id="dotted-line" patternUnits="userSpaceOnUse" width="10" height="2">
+                <rect width="5" height="2" fill="var(--primary-color)"/>
+                <rect x="5" width="5" height="2" fill="transparent"/>
+            </pattern>
+        </defs>
+        <line id="tour-line-1" class="tour-line" stroke="url(#dotted-line)" stroke-width="2" opacity="0"/>
+        <line id="tour-line-2" class="tour-line" stroke="url(#dotted-line)" stroke-width="2" opacity="0"/>
+        <line id="tour-line-3" class="tour-line" stroke="url(#dotted-line)" stroke-width="2" opacity="0"/>
+        <line id="tour-line-4" class="tour-line" stroke="url(#dotted-line)" stroke-width="2" opacity="0"/>
+        <line id="tour-line-5" class="tour-line" stroke="url(#dotted-line)" stroke-width="2" opacity="0"/>
+        <line id="tour-line-6" class="tour-line" stroke="url(#dotted-line)" stroke-width="2" opacity="0"/>
+    </svg>
+
+    <!-- AI Chat Assistant -->
+    <div id="ai-chatbot" class="ai-chatbot">
+        <div class="chatbot-toggle" onclick="toggleChatbot()">
+            <i class="fas fa-robot"></i>
+        </div>
+        <div class="chatbot-text">Chat with my bot</div>
+        <div class="chatbot-window" id="chatbot-window">
+            <div class="chatbot-header">
+                <div class="chatbot-info">
+                    <div class="chatbot-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="chatbot-details">
+                        <h4>Mtulisi's AI Assistant</h4>
+                        <span class="chatbot-status">Online</span>
+                    </div>
+                </div>
+                <div class="chatbot-controls">
+                    <button class="chatbot-minimize" onclick="minimizeChatbot()">
+                        <i class="fas fa-minus"></i>
+                    </button>
+                    <button class="chatbot-close" onclick="closeChatbot()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="chatbot-messages" id="chatbot-messages">
+                <div class="chatbot-message bot-message">
+                    <div class="message-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="message-content">
+                        <p>Hello! I'm Mtulisi's AI assistant. I can help you learn about his experience, projects, and skills. What would you like to know?</p>
+                        <span class="message-time">Just now</span>
+                    </div>
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <div class="quick-questions">
+                    <button class="quick-question" onclick="askQuestion('What are your main skills?')">Skills</button>
+                    <button class="quick-question" onclick="askQuestion('Tell me about your projects')">Projects</button>
+                    <button class="quick-question" onclick="askQuestion('How can I contact you?')">Contact</button>
+                </div>
+                <div class="input-group">
+                    <input type="text" id="chatbot-input" placeholder="Ask me anything about Mtulisi..." onkeypress="handleChatbotKeypress(event)">
+                    <button class="chatbot-send" onclick="sendMessage()">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Animated Background -->
+    <div id="particles-js"></div>
+    
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="{%url 'home'%}">
+                <i class="fas fa-code me-2"></i>Mtulisi Kurera
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="{%url 'home'%}" id="nav-home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{%url 'about'%}" id="nav-about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'education' %}" id="nav-education">Education</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{%url 'portfolio'%}" id="nav-portfolio">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{%url 'blog'%}" id="nav-blog">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{%url 'contact'%}" id="nav-contact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()">
+                            <i class="fas fa-moon" id="theme-icon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    {% block content %}{% endblock %}
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/mtulisi-kurera-313461229?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer" title="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.facebook.com/munyaradzikurera" target="_blank" rel="noopener noreferrer" title="Personal Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61564391472360" target="_blank" rel="noopener noreferrer" title="Work Facebook Page"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/munyaradzikurera/" target="_blank" rel="noopener noreferrer" title="Instagram Profile"><i class="fab fa-instagram"></i></a>
+                <a href="https://github.com/Mkeeyse" target="_blank" rel="noopener noreferrer" title="GitHub Profile"><i class="fab fa-github"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="{%url 'home'%}">Home</a>
+                <a href="{% url 'education' %}">Education</a>
+                <a  href="{%url 'portfolio'%}">Portfolio</a>
+                <a  href="{%url 'contact'%}">Contact</a>
+                <a href="#testimonials">Testimonials</a>
+            </div>
+            <p>&copy; Mtulisi Kurera | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Theme Toggle Functionality
+        function toggleTheme() {
+            const html = document.documentElement;
+            const themeIcon = document.getElementById('theme-icon');
+            const currentTheme = html.getAttribute('data-theme');
+            
+            // Immediately apply the new theme to prevent flash
+            if (currentTheme === 'dark') {
+                html.setAttribute('data-theme', 'light');
+                html.style.backgroundColor = '#ffffff';
+                document.body.style.backgroundColor = '#ffffff';
+                themeIcon.className = 'fas fa-sun';
+                localStorage.setItem('theme', 'light');
+            } else {
+                html.setAttribute('data-theme', 'dark');
+                html.style.backgroundColor = '#0a0a0a';
+                document.body.style.backgroundColor = '#0a0a0a';
+                themeIcon.className = 'fas fa-moon';
+                localStorage.setItem('theme', 'dark');
+            }
+        }
+
+        // Theme selection popup functions
+        function selectTheme(theme) {
+            const html = document.documentElement;
+            const themeIcon = document.getElementById('theme-icon');
+            
+            html.setAttribute('data-theme', theme);
+            localStorage.setItem('theme', theme);
+            localStorage.setItem('has-visited-before', 'true'); // Mark as visited
+            
+            // Apply theme immediately
+            html.style.backgroundColor = theme === 'light' ? '#ffffff' : '#0a0a0a';
+            document.body.style.backgroundColor = theme === 'light' ? '#ffffff' : '#0a0a0a';
+            
+            // Update theme toggle icon
+            themeIcon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+            
+            // Hide popup
+            document.getElementById('theme-popup').style.display = 'none';
+            
+            // Show tour after theme selection
+            showTourAfterThemeSelection();
+        }
+
+        function skipThemeSelection() {
+            localStorage.setItem('has-visited-before', 'true'); // Mark as visited
+            document.getElementById('theme-popup').style.display = 'none';
+            
+            // Show tour after skipping theme selection
+            showTourAfterThemeSelection();
+        }
+
+        // Site tour functions
+        let currentTourStep = 1;
+        const totalTourSteps = 6;
+
+        function showTour() {
+            const tour = document.getElementById('site-tour');
+            const tourLines = document.getElementById('tour-lines');
+            tour.style.display = 'block';
+            tourLines.style.display = 'block';
+            currentTourStep = 1;
+            updateTourStep();
+        }
+
+        function nextTourStep() {
+            if (currentTourStep < totalTourSteps) {
+                currentTourStep++;
+                updateTourStep();
+            } else {
+                closeTour();
+            }
+        }
+
+        function updateTourStep() {
+            // Hide all steps and lines
+            document.querySelectorAll('.tour-step').forEach(step => {
+                step.classList.remove('active');
+            });
+            document.querySelectorAll('.tour-line').forEach(line => {
+                line.style.opacity = '0';
+            });
+            
+            // Show current step
+            const currentStep = document.getElementById(`tour-step-${currentTourStep}`);
+            if (currentStep) {
+                currentStep.classList.add('active');
+                
+                // Get target nav element
+                const targetId = currentStep.getAttribute('data-target');
+                const targetElement = document.getElementById(targetId);
+                
+                if (targetElement) {
+                    // Highlight the target nav element with subtle effects
+                    targetElement.style.boxShadow = '0 0 20px rgba(0, 255, 136, 0.6), inset 0 0 10px rgba(0, 255, 136, 0.2)';
+                    targetElement.style.borderRadius = '8px';
+                    targetElement.style.background = 'rgba(0, 255, 136, 0.15)';
+                    targetElement.style.border = '2px solid rgba(0, 255, 136, 0.5)';
+                    targetElement.style.transform = 'scale(1.05)';
+                    targetElement.style.transition = 'all 0.3s ease';
+                    
+                    // Ensure text remains visible
+                    targetElement.style.color = 'inherit';
+                    targetElement.style.textShadow = '0 0 5px rgba(0, 255, 136, 0.8)';
+                    
+                    // Special handling for theme toggle button
+                    if (targetId === 'theme-toggle') {
+                        const icon = targetElement.querySelector('i');
+                        if (icon) {
+                            icon.style.color = 'var(--primary-color)';
+                            icon.style.textShadow = '0 0 10px rgba(0, 255, 136, 1)';
+                        }
+                    }
+                    
+                    // Draw connecting line
+                    drawConnectingLine(targetElement, currentStep, currentTourStep);
+                }
+            }
+            
+            // Update button text
+            const nextBtn = document.querySelector('.tour-footer .btn-primary');
+            if (nextBtn) {
+                nextBtn.textContent = currentTourStep < totalTourSteps ? 'Next' : 'Finish';
+            }
+        }
+
+        function drawConnectingLine(fromElement, toElement, stepNumber) {
+            const lineId = `tour-line-${stepNumber}`;
+            const line = document.getElementById(lineId);
+            
+            if (!line) return;
+            
+            // Get positions
+            const fromRect = fromElement.getBoundingClientRect();
+            const toRect = toElement.getBoundingClientRect();
+            
+            // Calculate start and end points
+            const startX = fromRect.left + fromRect.width / 2;
+            const startY = fromRect.bottom;
+            const endX = toRect.left;
+            const endY = toRect.top + toRect.height / 2;
+            
+            // Set line coordinates
+            line.setAttribute('x1', startX);
+            line.setAttribute('y1', startY);
+            line.setAttribute('x2', endX);
+            line.setAttribute('y2', endY);
+            
+            // Show the line with animation
+            line.style.opacity = '1';
+            line.style.stroke = 'var(--primary-color)';
+        }
+
+        function closeTour() {
+            document.getElementById('site-tour').style.display = 'none';
+            document.getElementById('tour-lines').style.display = 'none';
+            
+            // Clean up nav element highlighting
+            document.querySelectorAll('[id^="nav-"], #theme-toggle').forEach(nav => {
+                nav.style.boxShadow = '';
+                nav.style.borderRadius = '';
+                nav.style.background = '';
+                nav.style.border = '';
+                nav.style.transform = '';
+                nav.style.transition = '';
+                nav.style.color = '';
+                nav.style.textShadow = '';
+                
+                // Clean up icon styling for theme toggle
+                const icon = nav.querySelector('i');
+                if (icon) {
+                    icon.style.color = '';
+                    icon.style.textShadow = '';
+                }
+            });
+            
+            localStorage.setItem('tour-completed', 'true');
+        }
+
+        // Check if user has visited before
+        document.addEventListener('DOMContentLoaded', function() {
+            const hasVisitedBefore = localStorage.getItem('has-visited-before');
+            const tourCompleted = localStorage.getItem('tour-completed');
+            const currentPath = window.location.pathname;
+            
+            console.log('DOM loaded - checking conditions:', {
+                hasVisitedBefore,
+                tourCompleted,
+                currentPath,
+                isHomePage: currentPath === '/' || currentPath === '/home/'
+            });
+            
+            // Only show popup if user has NEVER visited before
+            if (!hasVisitedBefore) {
+                console.log('First time visitor - showing theme popup');
+                // Show theme selection popup only once ever
+                document.getElementById('theme-popup').style.display = 'flex';
+            } else if ((currentPath === '/' || currentPath === '/home/') && !tourCompleted) {
+                console.log('Returning visitor on home page - showing tour');
+                // Show tour only on home page and only if tour hasn't been completed
+                setTimeout(() => {
+                    showTour();
+                }, 1000);
+            } else {
+                console.log('Tour conditions not met:', {
+                    isHomePage: currentPath === '/' || currentPath === '/home/',
+                    tourCompleted: !!tourCompleted
+                });
+            }
+        });
+
+        // Show tour after theme selection
+        function showTourAfterThemeSelection() {
+            const tourCompleted = localStorage.getItem('tour-completed');
+            const currentPath = window.location.pathname;
+            
+            console.log('Checking tour conditions:', {
+                currentPath,
+                tourCompleted,
+                shouldShow: (currentPath === '/' || currentPath === '/home/') && !tourCompleted
+            });
+            
+            if ((currentPath === '/' || currentPath === '/home/') && !tourCompleted) {
+                setTimeout(() => {
+                    console.log('Showing tour...');
+                    showTour();
+                }, 1000);
+            }
+        }
+
+        // Manual tour trigger for testing (can be called from console)
+        function triggerTour() {
+            console.log('Manually triggering tour...');
+            showTour();
+        }
+
+        // Reset tour for testing (can be called from console)
+        function resetTour() {
+            localStorage.removeItem('tour-completed');
+            localStorage.removeItem('has-visited-before');
+            console.log('Tour reset. Refresh the page to see the tour again.');
+        }
+
+        // Handle window resize to update line positions
+        window.addEventListener('resize', function() {
+            if (document.getElementById('site-tour').style.display === 'block') {
+                updateTourStep();
+            }
+        });
+
+        // Load saved theme immediately to prevent flash
+        (function() {
+            const savedTheme = localStorage.getItem('theme') || 'dark';
+            const html = document.documentElement;
+            
+            // Apply theme immediately before DOM loads
+            html.setAttribute('data-theme', savedTheme);
+            if (savedTheme === 'light') {
+                html.style.backgroundColor = '#ffffff';
+                document.body.style.backgroundColor = '#ffffff';
+            } else {
+                html.style.backgroundColor = '#0a0a0a';
+                document.body.style.backgroundColor = '#0a0a0a';
+            }
+        })();
+
+        // Update theme icon after DOM loads
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedTheme = localStorage.getItem('theme') || 'dark';
+            const themeIcon = document.getElementById('theme-icon');
+            
+            if (savedTheme === 'light') {
+                themeIcon.className = 'fas fa-sun';
+            } else {
+                themeIcon.className = 'fas fa-moon';
+            }
+        });
+
+        // PWA Service Worker Registration
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function() {
+                navigator.serviceWorker.register('{% static "sw.js" %}')
+                    .then(function(registration) {
+                        console.log('Service Worker registered successfully:', registration.scope);
+                        
+                        // Check for updates
+                        registration.addEventListener('updatefound', function() {
+                            const newWorker = registration.installing;
+                            newWorker.addEventListener('statechange', function() {
+                                if (newWorker.state === 'installed' && navigator.serviceWorker.controller) {
+                                    // New content is available, show update notification
+                                    showUpdateNotification();
+                                }
+                            });
+                        });
+                    })
+                    .catch(function(error) {
+                        console.log('Service Worker registration failed:', error);
+                    });
+            });
+        }
+
+        // PWA Install Prompt
+        let deferredPrompt;
+        window.addEventListener('beforeinstallprompt', function(e) {
+            e.preventDefault();
+            deferredPrompt = e;
+            showInstallButton();
+        });
+
+        function showInstallButton() {
+            // Create install button if it doesn't exist
+            if (!document.getElementById('install-button')) {
+                const installButton = document.createElement('button');
+                installButton.id = 'install-button';
+                installButton.className = 'btn btn-primary position-fixed';
+                installButton.style.cssText = 'bottom: 100px; right: 20px; z-index: 1000; border-radius: 50px; padding: 10px 20px;';
+                installButton.innerHTML = '<i class="fas fa-download me-2"></i>Install App';
+                installButton.onclick = installApp;
+                document.body.appendChild(installButton);
+            }
+        }
+
+        function installApp() {
+            if (deferredPrompt) {
+                deferredPrompt.prompt();
+                deferredPrompt.userChoice.then(function(choiceResult) {
+                    if (choiceResult.outcome === 'accepted') {
+                        console.log('User accepted the install prompt');
+                    } else {
+                        console.log('User dismissed the install prompt');
+                    }
+                    deferredPrompt = null;
+                });
+            }
+        }
+
+        function showUpdateNotification() {
+            // Create update notification
+            const updateNotification = document.createElement('div');
+            updateNotification.className = 'alert alert-info position-fixed';
+            updateNotification.style.cssText = 'top: 20px; right: 20px; z-index: 10000; max-width: 300px;';
+            updateNotification.innerHTML = `
+                <div class="d-flex align-items-center">
+                    <i class="fas fa-sync-alt me-2"></i>
+                    <span>New version available!</span>
+                    <button class="btn btn-sm btn-primary ms-auto" onclick="updateApp()">Update</button>
+                </div>
+            `;
+            document.body.appendChild(updateNotification);
+            
+            // Auto-hide after 10 seconds
+            setTimeout(() => {
+                updateNotification.remove();
+            }, 10000);
+        }
+
+        function updateApp() {
+            if ('serviceWorker' in navigator) {
+                navigator.serviceWorker.getRegistration().then(function(registration) {
+                    if (registration && registration.waiting) {
+                        registration.waiting.postMessage({ type: 'SKIP_WAITING' });
+                        window.location.reload();
+                    }
+                });
+            }
+        }
+
+        // PWA Online/Offline Detection
+        window.addEventListener('online', function() {
+            showStatusMessage('You are back online!', 'success');
+        });
+
+        window.addEventListener('offline', function() {
+            showStatusMessage('You are offline. Some features may be limited.', 'warning');
+        });
+
+        function showStatusMessage(message, type) {
+            const statusMessage = document.createElement('div');
+            statusMessage.className = `alert alert-${type} position-fixed`;
+            statusMessage.style.cssText = 'top: 20px; left: 50%; transform: translateX(-50%); z-index: 10000; max-width: 400px;';
+            statusMessage.innerHTML = `
+                <div class="d-flex align-items-center">
+                    <i class="fas fa-${type === 'success' ? 'wifi' : 'wifi-slash'} me-2"></i>
+                    <span>${message}</span>
+                    <button class="btn btn-sm btn-close ms-auto" onclick="this.parentElement.parentElement.remove()"></button>
+                </div>
+            `;
+            document.body.appendChild(statusMessage);
+            
+            // Auto-hide after 5 seconds
+            setTimeout(() => {
+                if (statusMessage.parentElement) {
+                    statusMessage.remove();
+                }
+            }, 5000);
+        }
+
+        // AI Chatbot Functionality
+        let chatbotOpen = false;
+        let chatbotMinimized = false;
+
+        function toggleChatbot() {
+            const chatbotWindow = document.getElementById('chatbot-window');
+            if (chatbotOpen) {
+                closeChatbot();
+            } else {
+                openChatbot();
+            }
+        }
+
+        function openChatbot() {
+            const chatbotWindow = document.getElementById('chatbot-window');
+            chatbotWindow.classList.add('open');
+            chatbotOpen = true;
+            chatbotMinimized = false;
+            document.getElementById('chatbot-input').focus();
+        }
+
+        function closeChatbot() {
+            const chatbotWindow = document.getElementById('chatbot-window');
+            chatbotWindow.classList.remove('open');
+            chatbotOpen = false;
+            chatbotMinimized = false;
+        }
+
+        function minimizeChatbot() {
+            const chatbotWindow = document.getElementById('chatbot-window');
+            chatbotWindow.classList.toggle('minimized');
+            chatbotMinimized = !chatbotMinimized;
+        }
+
+        function handleChatbotKeypress(event) {
+            if (event.key === 'Enter') {
+                sendMessage();
+            }
+        }
+
+        function askQuestion(question) {
+            document.getElementById('chatbot-input').value = question;
+            sendMessage();
+        }
+
+        function sendMessage() {
+            const input = document.getElementById('chatbot-input');
+            const message = input.value.trim();
+            
+            if (!message) return;
+
+            // Add user message
+            addMessage(message, 'user');
+            input.value = '';
+
+            // Show typing indicator
+            showTypingIndicator();
+
+            // Generate AI response
+            setTimeout(() => {
+                hideTypingIndicator();
+                const response = generateAIResponse(message);
+                addMessage(response, 'bot');
+            }, 1500);
+        }
+
+        function addMessage(content, sender) {
+            const messagesContainer = document.getElementById('chatbot-messages');
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `chatbot-message ${sender}-message`;
+
+            const avatar = sender === 'bot' ? '<i class="fas fa-robot"></i>' : '<i class="fas fa-user"></i>';
+            const time = new Date().toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+
+            messageDiv.innerHTML = `
+                <div class="message-avatar">
+                    ${avatar}
+                </div>
+                <div class="message-content">
+                    <p>${content}</p>
+                    <span class="message-time">${time}</span>
+                </div>
+            `;
+
+            messagesContainer.appendChild(messageDiv);
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+        }
+
+        function showTypingIndicator() {
+            const messagesContainer = document.getElementById('chatbot-messages');
+            const typingDiv = document.createElement('div');
+            typingDiv.className = 'typing-indicator';
+            typingDiv.id = 'typing-indicator';
+            typingDiv.innerHTML = `
+                <div class="message-avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="typing-dots">
+                    <div class="typing-dot"></div>
+                    <div class="typing-dot"></div>
+                    <div class="typing-dot"></div>
+                </div>
+            `;
+            messagesContainer.appendChild(typingDiv);
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+        }
+
+        function hideTypingIndicator() {
+            const typingIndicator = document.getElementById('typing-indicator');
+            if (typingIndicator) {
+                typingIndicator.remove();
+            }
+        }
+
+        function generateAIResponse(userMessage) {
+            const message = userMessage.toLowerCase();
+            
+            // Enhanced greeting responses
+            if (message.includes('hello') || message.includes('hi') || message.includes('hey') || message.includes('good morning') || message.includes('good afternoon') || message.includes('good evening')) {
+                const greetings = [
+                    "Hello! 👋 I'm Mtulisi's AI assistant. I can help you learn about his professional background, skills, and projects. What would you like to know?",
+                    "Hi there! I'm here to help you discover Mtulisi's expertise in Business Analysis, Development, Product Management, and Marketing. How can I assist you today?",
+                    "Hey! Welcome to Mtulisi's portfolio. I can provide detailed information about his experience, projects, and how to get in touch. What interests you most?"
+                ];
+                return greetings[Math.floor(Math.random() * greetings.length)];
+            }
+            
+            // Skills and expertise with more detail
+            if (message.includes('skill') || message.includes('expertise') || message.includes('technology') || message.includes('what can') || message.includes('capabilities')) {
+                return "Mtulisi is a multi-skilled professional with expertise across several domains:<br><br>" +
+                       "🎯 <strong>Business Analysis:</strong> Requirements gathering, process optimization, stakeholder management, Power BI<br>" +
+                       "💻 <strong>Full Stack Development:</strong> Python, Django, Flutter, AWS, REST APIs, MySQL<br>" +
+                       "🚀 <strong>Product Management:</strong> 0-to-1 product building, growth marketing, user research<br>" +
+                       "📈 <strong>Marketing:</strong> Performance marketing, content creation, social media, analytics<br><br>" +
+                       "He's particularly strong in building enterprise-level systems and has generated $10K+ revenue through his SaaS platforms.";
+            }
+            
+            // Projects with more context
+            if (message.includes('project') || message.includes('work') || message.includes('experience') || message.includes('built') || message.includes('developed')) {
+                return "Mtulisi has built several impressive projects that demonstrate his versatility:<br><br>" +
+                       "🏢 <strong>Ample Age Accounting ERP:</strong> Multi-tenant SaaS serving 500+ users with 99% uptime, automated PAYE/NSSA/VAT calculations<br>" +
+                       "🏠 <strong>Vation Roofing Platform:</strong> E-commerce platform with cross-platform mobile app, integrated SMS functionality<br>" +
+                       "🏭 <strong>Zimplats IoT Application:</strong> Led requirements gathering for industrial IoT solution<br>" +
+                       "🏆 <strong>Country Club Subscription App:</strong> Achieved 95% user retention<br><br>" +
+                       "His projects have generated significant revenue and achieved high client satisfaction rates.";
+            }
+            
+            // Contact with more options
+            if (message.includes('contact') || message.includes('email') || message.includes('phone') || message.includes('reach') || message.includes('get in touch') || message.includes('hire')) {
+                return "You can reach Mtulisi through multiple channels:<br><br>" +
+                       "📧 <strong>Email:</strong> mkeeyse@gmail.com<br>" +
+                       "📱 <strong>Phone:</strong> +263 782 494 246<br>" +
+                       "📍 <strong>Location:</strong> Harare, Zimbabwe<br>" +
+                       "💼 <strong>Availability:</strong> Freelance projects, full-time opportunities, consulting work<br><br>" +
+                       "He's particularly interested in Business Analysis, Product Management, and Full Stack Development roles. Response time is typically within 24 hours.";
+            }
+            
+            // Education with more context
+            if (message.includes('education') || message.includes('degree') || message.includes('university') || message.includes('qualification') || message.includes('studied')) {
+                return "Mtulisi's educational background is impressive:<br><br>" +
+                       "🎓 <strong>BSc Honours in Business Management Systems</strong><br>" +
+                       "🏫 University of Zimbabwe (2020-2024)<br>" +
+                       "⭐ <strong>First Class Honours</strong> (Top 5% of class)<br><br>" +
+                       "His academic background uniquely combines business knowledge with technical skills, making him ideal for roles requiring both analytical thinking and technical implementation. This interdisciplinary approach is what sets him apart in the market.";
+            }
+            
+            // Experience with timeline
+            if (message.includes('experience') || message.includes('years') || message.includes('background') || message.includes('career') || message.includes('worked')) {
+                return "Mtulisi has 3+ years of progressive experience:<br><br>" +
+                       "📊 <strong>Business Analysis:</strong> Documented e-commerce systems for 5+ companies, led Zimplats IoT requirements<br>" +
+                       "💻 <strong>Systems Development:</strong> Built enterprise solutions with 95% user retention<br>" +
+                       "🚀 <strong>Product Management:</strong> Generated $10K+ revenue through SaaS platforms<br>" +
+                       "📈 <strong>Marketing:</strong> Achieved 5%+ conversion rates across multiple channels<br><br>" +
+                       "His experience spans from startup environments to large enterprise projects, giving him a well-rounded perspective.";
+            }
+            
+            // Salary/rates questions
+            if (message.includes('salary') || message.includes('rate') || message.includes('price') || message.includes('cost') || message.includes('fee')) {
+                return "Mtulisi's rates vary based on project scope and duration:<br><br>" +
+                       "💼 <strong>Freelance Projects:</strong> Competitive market rates<br>" +
+                       "🏢 <strong>Full-time Positions:</strong> Open to negotiation based on role and company<br>" +
+                       "📊 <strong>Consulting:</strong> Hourly or project-based pricing<br><br>" +
+                       "For specific pricing, please contact him directly at mkeeyse@gmail.com with your project details.";
+            }
+            
+            // Availability questions
+            if (message.includes('available') || message.includes('free') || message.includes('when') || message.includes('schedule')) {
+                return "Mtulisi's current availability:<br><br>" +
+                       "✅ <strong>Freelance Projects:</strong> Available for new projects<br>" +
+                       "🏢 <strong>Full-time Opportunities:</strong> Actively seeking<br>" +
+                       "📊 <strong>Consulting:</strong> Available for short-term engagements<br>" +
+                       "🌍 <strong>Remote Work:</strong> Open to remote and hybrid arrangements<br><br>" +
+                       "He's based in Harare, Zimbabwe but works with clients globally.";
+            }
+            
+            // Technology questions
+            if (message.includes('python') || message.includes('django') || message.includes('flutter') || message.includes('aws') || message.includes('technology stack')) {
+                return "Mtulisi's technology expertise includes:<br><br>" +
+                       "🐍 <strong>Python:</strong> Advanced proficiency, used in all major projects<br>" +
+                       "🌐 <strong>Django:</strong> Full-stack web development, REST APIs<br>" +
+                       "📱 <strong>Flutter:</strong> Cross-platform mobile development<br>" +
+                       "☁️ <strong>AWS:</strong> Cloud infrastructure and deployment<br>" +
+                       "🗄️ <strong>MySQL:</strong> Database design and optimization<br>" +
+                       "📊 <strong>Power BI:</strong> Business intelligence and analytics<br><br>" +
+                       "He stays current with the latest technologies and best practices.";
+            }
+            
+            // Help/assistance
+            if (message.includes('help') || message.includes('what can you') || message.includes('assist') || message.includes('support')) {
+                return "I can help you with information about:<br><br>" +
+                       "👤 <strong>Mtulisi's Background:</strong> Education, experience, skills<br>" +
+                       "💼 <strong>Professional Services:</strong> What he offers and how he can help<br>" +
+                       "🚀 <strong>Projects:</strong> Detailed information about his work<br>" +
+                       "📞 <strong>Contact:</strong> How to get in touch<br>" +
+                       "💰 <strong>Rates:</strong> Pricing and availability<br><br>" +
+                       "Just ask me anything about Mtulisi's professional profile!";
+            }
+            
+            // Thank you responses
+            if (message.includes('thank') || message.includes('thanks') || message.includes('appreciate')) {
+                return "You're very welcome! 😊 I'm here to help you learn about Mtulisi's professional background. Feel free to ask me anything else about his skills, projects, or how to get in touch. I'm always happy to help!";
+            }
+            
+            // Default intelligent response
+            return "That's a great question! 🤔 While I don't have specific information about that topic, I can tell you that Mtulisi is a versatile professional with expertise in Business Analysis, Full Stack Development, Product Management, and Marketing. He's built successful SaaS platforms, worked with enterprise clients, and has a strong track record of delivering results.<br><br>Would you like to know more about his specific skills, projects, or how to get in touch? I'm here to help!";
+        }
+
+        // Particles.js Configuration
+        particlesJS('particles-js', {
+            particles: {
+                number: { value: 80, density: { enable: true, value_area: 800 } },
+                color: { value: '#00ff88' },
+                shape: { type: 'circle' },
+                opacity: { value: 0.5, random: false },
+                size: { value: 3, random: true },
+                line_linked: { enable: true, distance: 150, color: '#00ff88', opacity: 0.4, width: 1 },
+                move: { enable: true, speed: 2, direction: 'none', random: false, straight: false, out_mode: 'out', bounce: false }
+            },
+            interactivity: {
+                detect_on: 'canvas',
+                events: { onhover: { enable: true, mode: 'repulse' }, onclick: { enable: true, mode: 'push' }, resize: true },
+                modes: { grab: { distance: 400, line_linked: { opacity: 1 } }, bubble: { distance: 400, size: 40, duration: 2, opacity: 8, speed: 3 }, repulse: { distance: 200, duration: 0.4 }, push: { particles_nb: 4 }, remove: { particles_nb: 2 } }
+            },
+            retina_detect: true
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    
+        // Smooth scrolling for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all elements with fade-in class
+        document.querySelectorAll('.fade-in').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+
+        // Terminal typing effect
+        function typeWriter(element, text, speed = 50) {
+            let i = 0;
+            element.innerHTML = '';
+            function type() {
+                if (i < text.length) {
+                    element.innerHTML += text.charAt(i);
+                    i++;
+                    setTimeout(type, speed);
+                }
+            }
+            type();
+        }
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,342 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Education & Projects - Mtulisi Kurera{% endblock %}
+
+{% block content %}
+<!-- Education Hero -->
+<section class="education-hero">
+    <div class="container">
+        <div class="row align-items-center min-vh-50">
+            <div class="col-lg-8 mx-auto text-center">
+                <h1 class="display-4 fw-bold mb-4">
+                    <span class="text-gradient">Education</span> & <span class="text-gradient">Live Projects</span>
+                </h1>
+                <p class="lead mb-5">
+                    Academic excellence meets real-world application. 
+                    Discover my educational journey and the live systems I've built.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Academic Excellence Section -->
+<section class="academic-excellence py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fade-in">
+            <i class="fas fa-graduation-cap me-3"></i>Academic Excellence
+        </h2>
+        <div class="row g-4">
+            <!-- University Achievement -->
+            <div class="col-lg-8 mx-auto">
+                <div class="achievement-card fade-in">
+                    <div class="achievement-header">
+                        <div class="achievement-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="achievement-title">
+                            <h3>BSc Honours in Business Management Systems</h3>
+                            <p class="achievement-subtitle">University of Zimbabwe | 2020-2024</p>
+                        </div>
+                    </div>
+                    <div class="achievement-content">
+                        <div class="achievement-badge">
+                            <span class="badge-text">FIRST CLASS HONOURS</span>
+                            <span class="badge-subtitle">Top 5% of Class</span>
+                        </div>
+                        <div class="achievement-details">
+                            <div class="detail-item">
+                                <i class="fas fa-star"></i>
+                                <span>Specialization: Business Systems Analysis & Software Development</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-book"></i>
+                                <span>Relevant Coursework: Object-Oriented Programming, Database Design, Web Development, Software Engineering, Data Structures & Algorithms, System Analysis & Design</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Focus Areas: Business Process Analysis, Requirements Engineering, Database Management, System Analysis & Design, Project Management, Business Intelligence</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Educational Timeline -->
+<section class="education-timeline py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fade-in">
+            <i class="fas fa-timeline me-3"></i>Educational Journey
+        </h2>
+        <div class="timeline-container">
+            <div class="timeline-item fade-in">
+                <div class="timeline-date">2014-2017</div>
+                <div class="timeline-content">
+                    <div class="timeline-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <h3>O Level - Dzivaresekwa High 1</h3>
+                    <p>9 O-Level Passes with distinction</p>
+                    <div class="timeline-achievements">
+                        <span class="achievement-tag">Academic Excellence</span>
+                        <span class="achievement-tag">Leadership</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-date">2017-2019</div>
+                <div class="timeline-content">
+                    <div class="timeline-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3>A Level - Masvingo High</h3>
+                    <p>4 A-Level Passes with distinction</p>
+                    <div class="timeline-achievements">
+                        <span class="achievement-tag">Academic Excellence</span>
+                        <span class="achievement-tag">STEM Focus</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in highlight">
+                <div class="timeline-date">2020-2024</div>
+                <div class="timeline-content">
+                    <div class="timeline-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>University of Zimbabwe</h3>
+                    <p><strong>BSc Honours in Business Management Systems</strong></p>
+                    <div class="timeline-achievements">
+                        <span class="achievement-tag highlight">First Class Honours</span>
+                        <span class="achievement-tag highlight">Top 5%</span>
+                        <span class="achievement-tag">Business Systems</span>
+                        <span class="achievement-tag">Software Development</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Live Projects Section -->
+<section class="live-projects py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fade-in">
+            <i class="fas fa-globe me-3"></i>Live Projects & Systems
+        </h2>
+        <div class="row g-4">
+            <!-- Ample Age Accounting ERP -->
+            <div class="col-lg-6">
+                <div class="project-card fade-in">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <div class="project-title">
+                            <h3>Ample Age Accounting ERP</h3>
+                            <p class="project-subtitle">Enterprise Resource Planning System</p>
+                        </div>
+                        <div class="project-status">
+                            <span class="status-badge live">LIVE</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-description">
+                            Comprehensive enterprise accounting and business management system with advanced financial modules, multi-tenant architecture, and real-time reporting capabilities.
+                        </p>
+                        <div class="project-features">
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Multi-tenant SaaS architecture</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Automated PAYE, NSSA, and VAT calculations</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Inter-branch transfers and inventory management</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Fleet tracking and driver management</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Multi-currency support and AVCO costing</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">AWS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://ampleageaccounting.com/" target="_blank" class="btn btn-primary">
+                                <i class="fas fa-external-link-alt me-2"></i>Visit Live System
+                            </a>
+                            <div class="project-metrics">
+                                <div class="metric-item">
+                                    <span class="metric-number">99%</span>
+                                    <span class="metric-text">Uptime</span>
+                                </div>
+                                <div class="metric-item">
+                                    <span class="metric-number">500+</span>
+                                    <span class="metric-text">Users</span>
+                                </div>
+                                <div class="metric-item">
+                                    <span class="metric-number">2</span>
+                                    <span class="metric-text">Clients</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vation Roofing Website -->
+            <div class="col-lg-6">
+                <div class="project-card fade-in">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <div class="project-title">
+                            <h3>Vation Roofing Website</h3>
+                            <p class="project-subtitle">E-commerce & Customer Management Platform</p>
+                        </div>
+                        <div class="project-status">
+                            <span class="status-badge live">LIVE</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-description">
+                            Dynamic e-commerce website with customer management system, product showcase, and integrated mobile app for comprehensive roofing solutions business.
+                        </p>
+                        <div class="project-features">
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Dynamic product and project management</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Customer classification system (Leads, Prospects, Customers)</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Bulk SMS functionality with Twilio API</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Blog and content management system</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Cross-platform mobile app integration</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">Twilio API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://vation.pythonanywhere.com/" target="_blank" class="btn btn-primary">
+                                <i class="fas fa-external-link-alt me-2"></i>Visit Live Website
+                            </a>
+                            <div class="project-metrics">
+                                <div class="metric-item">
+                                    <span class="metric-number">100%</span>
+                                    <span class="metric-text">Responsive</span>
+                                </div>
+                                <div class="metric-item">
+                                    <span class="metric-number">Real-time</span>
+                                    <span class="metric-text">Updates</span>
+                                </div>
+                                <div class="metric-item">
+                                    <span class="metric-number">Multi</span>
+                                    <span class="metric-text">Platform</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Technical Skills Section -->
+<section class="technical-skills py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fade-in">
+            <i class="fas fa-code me-3"></i>Technical Expertise
+        </h2>
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6">
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h4>Backend Development</h4>
+                    <div class="skill-items">
+                        <span class="skill-item">Python</span>
+                        <span class="skill-item">Django</span>
+                        <span class="skill-item">REST APIs</span>
+                        <span class="skill-item">Database Design</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h4>Mobile Development</h4>
+                    <div class="skill-items">
+                        <span class="skill-item">Flutter</span>
+                        <span class="skill-item">Cross-platform</span>
+                        <span class="skill-item">iOS/Android</span>
+                        <span class="skill-item">API Integration</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h4>Cloud & DevOps</h4>
+                    <div class="skill-items">
+                        <span class="skill-item">AWS</span>
+                        <span class="skill-item">Docker</span>
+                        <span class="skill-item">Git</span>
+                        <span class="skill-item">CI/CD</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h4>Business Intelligence</h4>
+                    <div class="skill-items">
+                        <span class="skill-item">Power BI</span>
+                        <span class="skill-item">SQL</span>
+                        <span class="skill-item">Analytics</span>
+                        <span class="skill-item">Reporting</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

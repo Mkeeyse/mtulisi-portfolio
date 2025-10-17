@@ -1,0 +1,382 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Portfolio - Mtulisi Kurera{% endblock %}
+
+{% block content %}
+<!-- Portfolio Hero -->
+<section class="portfolio-hero">
+    <div class="container">
+        <div class="row align-items-center min-vh-50">
+            <div class="col-lg-8 mx-auto text-center">
+                <h1 class="display-4 fw-bold mb-4">
+                    My <span class="text-gradient">Portfolio</span>
+                </h1>
+                <p class="lead mb-5">
+                    Explore my professional expertise across multiple domains. 
+                    From technical development to business strategy, discover how I bring ideas to life.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Professional Roles Section -->
+<section class="professional-roles py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fade-in">
+            <i class="fas fa-user-tie me-3"></i>Professional Roles
+        </h2>
+        <div class="row g-4">
+            <!-- Business Analyst Card -->
+            <div class="col-lg-6 col-xl-3">
+                <div class="role-card fade-in">
+                    <div class="role-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Business Analyst</h3>
+                    <p>Process optimization, requirements gathering, and digital transformation expertise.</p>
+                    <div class="role-skills">
+                        <span class="skill-tag">Requirements Analysis</span>
+                        <span class="skill-tag">Process Mapping</span>
+                        <span class="skill-tag">Stakeholder Management</span>
+                        <span class="skill-tag">Power BI</span>
+                    </div>
+                    <div class="role-metrics">
+                        <div class="metric">
+                            <span class="metric-value">30%</span>
+                            <span class="metric-label">Efficiency Improvement</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">95%</span>
+                            <span class="metric-label">Stakeholder Satisfaction</span>
+                        </div>
+        </div>
+        </div>
+    </div>
+
+            <!-- Product Manager Card -->
+            <div class="col-lg-6 col-xl-3">
+                <div class="role-card fade-in">
+                    <div class="role-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Product Manager</h3>
+                    <p>0-to-1 product experience building revenue-generating SaaS platforms.</p>
+                    <div class="role-skills">
+                        <span class="skill-tag">Product Strategy</span>
+                        <span class="skill-tag">User Research</span>
+                        <span class="skill-tag">Roadmap Planning</span>
+                        <span class="skill-tag">Growth Marketing</span>
+                    </div>
+                    <div class="role-metrics">
+                        <div class="metric">
+                            <span class="metric-value">$10K+</span>
+                            <span class="metric-label">Annual Revenue</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">95%</span>
+                            <span class="metric-label">Client Retention</span>
+                        </div>
+        </div>
+        </div>
+    </div>
+
+            <!-- Marketing Manager Card -->
+            <div class="col-lg-6 col-xl-3">
+                <div class="role-card fade-in">
+                    <div class="role-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3>Marketing Manager</h3>
+                    <p>Performance marketing specialist with proven revenue generation and full-service capabilities.</p>
+                    <div class="role-skills">
+                        <span class="skill-tag">Performance Marketing</span>
+                        <span class="skill-tag">Social Media</span>
+                        <span class="skill-tag">Content Creation</span>
+                        <span class="skill-tag">Analytics</span>
+                    </div>
+                    <div class="role-metrics">
+                        <div class="metric">
+                            <span class="metric-value">5%+</span>
+                            <span class="metric-label">Conversion Rate</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">$10K+</span>
+                            <span class="metric-label">Revenue Generated</span>
+                        </div>
+        </div>
+        </div>
+    </div>
+
+            <!-- Full Stack Developer Card -->
+            <div class="col-lg-6 col-xl-3">
+                <div class="role-card fade-in">
+                    <div class="role-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Full Stack Developer</h3>
+                    <p>Python/Django backend with Flutter mobile development and AWS infrastructure expertise.</p>
+                    <div class="role-skills">
+                        <span class="skill-tag">Python/Django</span>
+                        <span class="skill-tag">Flutter</span>
+                        <span class="skill-tag">AWS</span>
+                        <span class="skill-tag">REST APIs</span>
+                    </div>
+                    <div class="role-metrics">
+                        <div class="metric">
+                            <span class="metric-value">99%</span>
+                            <span class="metric-label">System Uptime</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">500+</span>
+                            <span class="metric-label">Concurrent Users</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+</section>
+
+<!-- Technical Projects Section -->
+<section class="technical-projects py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fade-in">
+            <i class="fas fa-laptop-code me-3"></i>Technical Projects
+        </h2>
+        <div class="row g-4">
+            <!-- ERP System Project -->
+            <div class="col-lg-6">
+                <div class="project-card fade-in">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <div class="project-title">
+                            <h3>Enterprise ERP System</h3>
+                            <p class="project-subtitle">Multi-tenant SaaS Platform</p>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-description">
+                            Comprehensive enterprise resource planning platform with advanced financial and operational modules including POS, payroll, procurement, inventory management, and fleet tracking.
+                        </p>
+                        <div class="project-features">
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Automated PAYE, NSSA, and VAT calculations</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Inter-branch transfers and consignment tracking</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>AVCO costing and multi-currency support</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Driver and vehicle tracking capabilities</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">AWS</span>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric-item">
+                                <span class="metric-number">2</span>
+                                <span class="metric-text">Enterprise Clients</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-number">99%</span>
+                                <span class="metric-text">Uptime</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-number">500+</span>
+                                <span class="metric-text">Users</span>
+                            </div>
+                        </div>
+                    </div>
+        </div>
+    </div>
+
+            <!-- Vation Roofing CRM -->
+            <div class="col-lg-6">
+                <div class="project-card fade-in">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="project-title">
+                            <h3>Vation Roofing CRM</h3>
+                            <p class="project-subtitle">Cross-Platform Customer Management</p>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-description">
+                            Full-stack customer management solution with Flutter mobile app and Django web backend. Integrated REST API layer for seamless mobile-web data synchronization.
+                        </p>
+                        <div class="project-features">
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Cross-platform solution (iOS, Android, Web)</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Real-time data synchronization</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Secure authentication system</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Comprehensive reporting features</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">REST API</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric-item">
+                                <span class="metric-number">3</span>
+                                <span class="metric-text">Platforms</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-number">Real-time</span>
+                                <span class="metric-text">Sync</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-number">100%</span>
+                                <span class="metric-text">Secure</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Showcase -->
+<section class="skills-showcase py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fade-in">
+            <i class="fas fa-tools me-3"></i>Technical Skills
+        </h2>
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="skill-category fade-in">
+                    <div class="skill-category-header">
+                        <i class="fas fa-code"></i>
+                        <h3>Backend Development</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Django</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">REST APIs</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Database Design</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+
+            <div class="col-lg-4">
+                <div class="skill-category fade-in">
+                    <div class="skill-category-header">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>Mobile & Frontend</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Flutter</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Bootstrap</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Responsive Design</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 92%"></div>
+                            </div>
+                        </div>
+                    </div>
+        </div>
+    </div>
+
+            <div class="col-lg-4">
+                <div class="skill-category fade-in">
+                    <div class="skill-category-header">
+                        <i class="fas fa-cloud"></i>
+                        <h3>Cloud & DevOps</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">AWS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Docker</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Git</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">CI/CD</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

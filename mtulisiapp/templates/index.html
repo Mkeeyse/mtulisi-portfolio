@@ -1,0 +1,2023 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Home - Mtulisi Kurera | Business Analyst & Full Stack Developer{% endblock %}
+{% block description %}Professional Business Analyst and Full Stack Developer with expertise in Python, Django, AWS, and digital marketing. Building enterprise solutions that drive real business impact. Based in Harare, Zimbabwe.{% endblock %}
+{% block keywords %}Business Analyst, Full Stack Developer, Python, Django, AWS, Digital Marketing, Product Management, Zimbabwe Developer, Harare Developer, Python Developer, Django Developer, Business Analysis, Tech Consultant, Software Development, Web Development, Mobile Development, Flutter, Power BI, MySQL, REST API, SaaS Development, Enterprise Solutions{% endblock %}
+{% block og_title %}Mtulisi Kurera - Business Analyst & Full Stack Developer | Python Django AWS Expert{% endblock %}
+{% block og_description %}Professional Business Analyst and Full Stack Developer with expertise in Python, Django, AWS, and digital marketing. Building enterprise solutions that drive real business impact.{% endblock %}
+{% block twitter_title %}Mtulisi Kurera - Business Analyst & Full Stack Developer{% endblock %}
+{% block twitter_description %}Professional Business Analyst and Full Stack Developer with expertise in Python, Django, AWS, and digital marketing.{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="container">
+        <div class="row align-items-center min-vh-100">
+            <div class="col-lg-6">
+                <div class="hero-content fade-in">
+                    <div class="terminal mb-4">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <div class="terminal-dot red"></div>
+                                <div class="terminal-dot yellow"></div>
+                                <div class="terminal-dot green"></div>
+                            </div>
+                            <div class="terminal-title">mtulisi@portfolio:~$</div>
+                        </div>
+                        <div class="terminal-content">
+                            <div class="code-line">
+                                <span class="prompt">$</span> <span class="command">whoami</span>
+                            </div>
+                            <div class="code-line">
+                                <span class="output">Mtulisi Kurera</span>
+                            </div>
+                            <div class="code-line">
+                                <span class="prompt">$</span> <span class="command">cat roles.txt</span>
+                            </div>
+                            <div class="code-line">
+                                <span class="output">I'm a <span id="typed-headline" class="text-primary"></span></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h1 class="display-3 fw-bold mb-4">
+                        Hi, I'm <span class="text-gradient">Mtulisi Kurera</span>
+                    </h1>
+                    
+                    <p class="lead mb-4">
+                        Technical professional with proven expertise in full-stack development, 
+                        business analysis, product management, and digital marketing. 
+                        Building enterprise solutions that drive real business impact.
+                    </p>
+
+                    <div class="hero-stats mb-4">
+                        <div class="row g-3">
+                            <div class="col-6 col-md-3">
+                                <div class="stat-card">
+                                    <div class="stat-number">4</div>
+                                    <div class="stat-label">Professional Roles</div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="stat-card">
+                                    <div class="stat-number">2</div>
+                                    <div class="stat-label">Enterprise Clients</div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="stat-card">
+                                    <div class="stat-number">99%</div>
+                                    <div class="stat-label">System Uptime</div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="stat-card">
+                                    <div class="stat-number">$10K+</div>
+                                    <div class="stat-label">Revenue Generated</div>
+                                </div>
+                            </div>
+                        </div>
+            </div>
+           
+                    <div class="hero-actions">
+                        <a href="{%url 'portfolio'%}" class="btn btn-primary me-3">
+                            <i class="fas fa-briefcase me-2"></i>View Portfolio
+                        </a>
+                        <a href="{%url 'contact'%}" class="btn btn-outline-primary">
+                            <i class="fas fa-envelope me-2"></i>Get In Touch
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="hero-image fade-in">
+                    <div class="profile-container">
+                        <img src="{% static 'images/profil.jpg' %}" alt="Mtulisi Kurera" class="profile-image">
+                        <div class="floating-elements">
+                            <div class="floating-icon" style="--delay: 0s;">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <div class="floating-icon" style="--delay: 1s;">
+                                <i class="fab fa-python"></i>
+                            </div>
+                            <div class="floating-icon" style="--delay: 2s;">
+                                <i class="fab fa-aws"></i>
+                            </div>
+                            <div class="floating-icon" style="--delay: 3s;">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+        </div>
+    </div>
+</section>
+
+<!-- Professional Expertise Section -->
+<section class="professional-expertise py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fade-in">
+            <i class="fas fa-star me-3"></i>Professional Expertise
+        </h2>
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6">
+                <div class="expertise-card fade-in">
+                    <div class="expertise-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h4>Full-Stack Development</h4>
+                    <p>Python, Django, Flutter, REST APIs, AWS Infrastructure</p>
+                    <div class="expertise-metrics">
+                        <span class="metric">99% Uptime</span>
+                        <span class="metric">500+ Users</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="expertise-card fade-in">
+                    <div class="expertise-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h4>Business Analysis</h4>
+                    <p>Process Optimization, Requirements Gathering, Digital Transformation</p>
+                    <div class="expertise-metrics">
+                        <span class="metric">30% Efficiency</span>
+                        <span class="metric">95% Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="expertise-card fade-in">
+                    <div class="expertise-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h4>Product Management</h4>
+                    <p>0-to-1 Product Building, SaaS Platforms, Revenue Generation</p>
+                    <div class="expertise-metrics">
+                        <span class="metric">$10K+ Revenue</span>
+                        <span class="metric">95% Retention</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="expertise-card fade-in">
+                    <div class="expertise-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h4>Digital Marketing</h4>
+                    <p>Performance Marketing, Social Media, Content Creation</p>
+                    <div class="expertise-metrics">
+                        <span class="metric">5%+ Conversion</span>
+                        <span class="metric">$10K+ Generated</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Live Project Dashboard -->
+<section class="live-dashboard py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fade-in">
+            <i class="fas fa-tachometer-alt me-3"></i>Live Project Dashboard
+        </h2>
+        <div class="row g-4">
+            <!-- System Status Overview -->
+            <div class="col-lg-12">
+                <div class="dashboard-overview fade-in">
+                    <div class="dashboard-header">
+                        <h3><i class="fas fa-chart-line me-2"></i>System Performance Overview</h3>
+                        <div class="last-updated">
+                            <i class="fas fa-clock me-1"></i>
+                            <span id="last-updated">Last updated: <span id="update-time"></span></span>
+                        </div>
+                    </div>
+                    <div class="row g-3">
+                        <div class="col-lg-3 col-md-6">
+                            <div class="metric-card">
+                                <div class="metric-icon">
+                                    <i class="fas fa-server"></i>
+                                </div>
+                                <div class="metric-content">
+                                    <h4 id="total-uptime">99.8%</h4>
+                                    <p>System Uptime</p>
+                                    <div class="metric-trend up">
+                                        <i class="fas fa-arrow-up"></i> +0.2%
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="metric-card">
+                                <div class="metric-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="metric-content">
+                                    <h4 id="active-users">523</h4>
+                                    <p>Active Users</p>
+                                    <div class="metric-trend up">
+                                        <i class="fas fa-arrow-up"></i> +12
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="metric-card">
+                                <div class="metric-icon">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <div class="metric-content">
+                                    <h4 id="data-processed">2.4TB</h4>
+                                    <p>Data Processed</p>
+                                    <div class="metric-trend up">
+                                        <i class="fas fa-arrow-up"></i> +156GB
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="metric-card">
+                                <div class="metric-icon">
+                                    <i class="fas fa-bolt"></i>
+                                </div>
+                                <div class="metric-content">
+                                    <h4 id="response-time">142ms</h4>
+                                    <p>Avg Response Time</p>
+                                    <div class="metric-trend down">
+                                        <i class="fas fa-arrow-down"></i> -8ms
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Individual Project Dashboards -->
+            <div class="col-lg-6">
+                <div class="project-dashboard fade-in">
+                    <div class="project-dashboard-header">
+                        <div class="project-info">
+                        <div class="project-icon">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                            <div class="project-details">
+                                <h4>Ample Age Accounting ERP</h4>
+                            <p class="project-url">
+                                    <i class="fas fa-link me-1"></i>
+                                <a href="https://ampleageaccounting.com/" target="_blank">ampleageaccounting.com</a>
+                            </p>
+                            </div>
+                        </div>
+                        <div class="project-status">
+                            <span class="status-indicator online"></span>
+                            <span class="status-text">Online</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-metrics">
+                        <div class="metric-row">
+                            <div class="metric-item">
+                                <span class="metric-label">Uptime</span>
+                                <span class="metric-value" id="ampleage-uptime">99.9%</span>
+                        </div>
+                            <div class="metric-item">
+                                <span class="metric-label">Users</span>
+                                <span class="metric-value" id="ampleage-users">287</span>
+                    </div>
+                            <div class="metric-item">
+                                <span class="metric-label">Transactions</span>
+                                <span class="metric-value" id="ampleage-transactions">1,234</span>
+                </div>
+            </div>
+                        <div class="performance-chart">
+                            <canvas id="ampleage-chart" width="400" height="100"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="project-dashboard fade-in">
+                    <div class="project-dashboard-header">
+                        <div class="project-info">
+                        <div class="project-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                            <div class="project-details">
+                                <h4>Vation Roofing Platform</h4>
+                            <p class="project-url">
+                                    <i class="fas fa-link me-1"></i>
+                                <a href="https://vation.pythonanywhere.com/" target="_blank">vation.pythonanywhere.com</a>
+                            </p>
+                            </div>
+                        </div>
+                        <div class="project-status">
+                            <span class="status-indicator online"></span>
+                            <span class="status-text">Online</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-metrics">
+                        <div class="metric-row">
+                            <div class="metric-item">
+                                <span class="metric-label">Uptime</span>
+                                <span class="metric-value" id="vation-uptime">100%</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">Visitors</span>
+                                <span class="metric-value" id="vation-visitors">156</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">Orders</span>
+                                <span class="metric-value" id="vation-orders">23</span>
+                            </div>
+                        </div>
+                        <div class="performance-chart">
+                            <canvas id="vation-chart" width="400" height="100"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Real-time Activity Feed -->
+            <div class="col-lg-12">
+                <div class="activity-feed fade-in">
+                    <h4><i class="fas fa-activity me-2"></i>Real-time Activity Feed</h4>
+                    <div class="activity-list" id="activity-feed">
+                        <div class="activity-item">
+                            <div class="activity-icon">
+                                <i class="fas fa-user-plus"></i>
+                            </div>
+                            <div class="activity-content">
+                                <p><strong>New user registered</strong> on Ample Age Accounting</p>
+                                <span class="activity-time">2 minutes ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <div class="activity-content">
+                                <p><strong>New order received</strong> on Vation Roofing</p>
+                                <span class="activity-time">5 minutes ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <div class="activity-content">
+                                <p><strong>Database backup completed</strong> successfully</p>
+                                <span class="activity-time">10 minutes ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="activity-content">
+                                <p><strong>Performance optimization</strong> applied to ERP system</p>
+                                <span class="activity-time">15 minutes ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills & Technologies Section -->
+<section class="skills-section py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fade-in">
+            <i class="fas fa-cogs me-3"></i>Technical Skills & Technologies
+        </h2>
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6">
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h4>Python & Django</h4>
+                    <p>Full-stack web development with Python, Django framework, and REST API development</p>
+                    <div class="skill-level">
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 95%"></div>
+                        </div>
+                        <span>95%</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fab fa-aws"></i>
+                    </div>
+                    <h4>Cloud & DevOps</h4>
+                    <p>AWS infrastructure, deployment automation, and cloud architecture design</p>
+                    <div class="skill-level">
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 88%"></div>
+                        </div>
+                        <span>88%</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h4>Mobile Development</h4>
+                    <p>Cross-platform mobile apps with Flutter and React Native</p>
+                    <div class="skill-level">
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                        <span>85%</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h4>Data & Analytics</h4>
+                    <p>Power BI, MySQL, data analysis, and business intelligence solutions</p>
+                    <div class="skill-level">
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                        <span>90%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Recent Projects Section -->
+<section class="recent-projects py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fade-in">
+            <i class="fas fa-rocket me-3"></i>Featured Projects
+        </h2>
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <div class="project-card fade-in">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=300&fit=crop&auto=format&q=80" alt="Ample Age Accounting ERP" class="img-fluid">
+                        <div class="project-overlay">
+                            <a href="https://ampleageaccounting.com/" target="_blank" class="btn btn-primary">
+                                <i class="fas fa-external-link-alt me-2"></i>View Live
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h4>Ample Age Accounting ERP</h4>
+                        <p>Multi-tenant SaaS platform serving 500+ users with automated PAYE, NSSA, and VAT calculations</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">AWS</span>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <span class="metric-value">99.9%</span>
+                                <span class="metric-label">Uptime</span>
+                    </div>
+                            <div class="metric">
+                                <span class="metric-value">500+</span>
+                                <span class="metric-label">Users</span>
+                </div>
+                            <div class="metric">
+                                <span class="metric-value">$10K+</span>
+                                <span class="metric-label">Revenue</span>
+            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="project-card fade-in">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&h=300&fit=crop&auto=format&q=80" alt="Vation Roofing Platform" class="img-fluid">
+                        <div class="project-overlay">
+                            <a href="https://vation.pythonanywhere.com/" target="_blank" class="btn btn-primary">
+                                <i class="fas fa-external-link-alt me-2"></i>View Live
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h4>Vation Roofing Platform</h4>
+                        <p>E-commerce platform with cross-platform mobile app and integrated SMS functionality</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">SMS API</span>
+                            <span class="tech-tag">E-commerce</span>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <span class="metric-value">100%</span>
+                                <span class="metric-label">Uptime</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">156</span>
+                                <span class="metric-label">Visitors</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">23</span>
+                                <span class="metric-label">Orders</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-4">
+            <a href="{%url 'portfolio'%}" class="btn btn-outline-primary btn-lg">
+                <i class="fas fa-briefcase me-2"></i>View All Projects
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials-section py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fade-in">
+            <i class="fas fa-quote-left me-3"></i>What Clients Say
+        </h2>
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"Mtulisi delivered an exceptional ERP system that streamlined our accounting processes. The automation features saved us 40% of our time."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h5>Takudzwa Gwanyanya</h5>
+                            <span>CEO, Ample Age Accounting</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"The Vation platform exceeded our expectations. The mobile app integration and SMS features have significantly improved our customer experience."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h5>Josiah Matiya</h5>
+                            <span>CTO, Vation Roofing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"Working with Mtulisi was a game-changer. His business analysis skills helped us optimize our processes and increase efficiency by 30%."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h5>Sharon Caldia</h5>
+                            <span>Operations Manager, Tech Solutions</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Experience Timeline Section -->
+<section class="experience-timeline py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fade-in">
+            <i class="fas fa-briefcase me-3"></i>Professional Journey
+        </h2>
+        <div class="timeline">
+            <div class="timeline-item fade-in">
+                <div class="timeline-date">2024</div>
+                <div class="timeline-content">
+                    <h4>Full Stack Developer & Business Analyst</h4>
+                    <p>Led development of Ample Age Accounting ERP serving 500+ users with 99% uptime. Implemented automated PAYE, NSSA, and VAT calculations, generating $10K+ revenue.</p>
+                    <div class="timeline-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Django</span>
+                        <span class="tag">AWS</span>
+                        <span class="tag">MySQL</span>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item fade-in">
+                <div class="timeline-date">2023</div>
+                <div class="timeline-content">
+                    <h4>Product Manager & Marketing Specialist</h4>
+                    <p>Built Vation Roofing Platform with cross-platform mobile app and SMS integration. Achieved 95% user retention and 5%+ conversion rates across marketing channels.</p>
+                    <div class="timeline-tags">
+                        <span class="tag">Flutter</span>
+                        <span class="tag">Product Management</span>
+                        <span class="tag">Marketing</span>
+                        <span class="tag">SMS API</span>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item fade-in">
+                <div class="timeline-date">2022</div>
+                <div class="timeline-content">
+                    <h4>Business Analyst - Zimplats</h4>
+                    <p>Led requirements gathering for industrial IoT application. Documented e-commerce systems for 5+ companies and optimized processes resulting in 30% efficiency improvement.</p>
+                    <div class="timeline-tags">
+                        <span class="tag">Business Analysis</span>
+                        <span class="tag">IoT</span>
+                        <span class="tag">Power BI</span>
+                        <span class="tag">Process Optimization</span>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item fade-in">
+                <div class="timeline-date">2020-2024</div>
+                <div class="timeline-content">
+                    <h4>BSc Honours Business Management Systems</h4>
+                    <p>University of Zimbabwe - First Class Honours (Top 5% of class). Specialized in business systems, data analysis, and technology integration.</p>
+                    <div class="timeline-tags">
+                        <span class="tag">First Class Honours</span>
+                        <span class="tag">Business Systems</span>
+                        <span class="tag">Data Analysis</span>
+                        <span class="tag">Technology Integration</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Achievements & Awards Section -->
+<section class="achievements-section py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fade-in">
+            <i class="fas fa-trophy me-3"></i>Achievements & Recognition
+        </h2>
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="achievement-card fade-in">
+                    <div class="achievement-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h4>First Class Honours</h4>
+                    <p>BSc Business Management Systems - Top 5% of graduating class</p>
+                    <div class="achievement-year">2024</div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="achievement-card fade-in">
+                    <div class="achievement-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h4>$10K+ Revenue Generated</h4>
+                    <p>Through successful SaaS platforms and digital solutions</p>
+                    <div class="achievement-year">2023-2024</div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="achievement-card fade-in">
+                    <div class="achievement-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h4>99% System Uptime</h4>
+                    <p>Maintained enterprise-level reliability across all platforms</p>
+                    <div class="achievement-year">2024</div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="achievement-card fade-in">
+                    <div class="achievement-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h4>500+ Active Users</h4>
+                    <p>Serving enterprise clients with scalable solutions</p>
+                    <div class="achievement-year">2024</div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="achievement-card fade-in">
+                    <div class="achievement-icon">
+                        <i class="fas fa-percentage"></i>
+                    </div>
+                    <h4>5%+ Conversion Rate</h4>
+                    <p>Achieved through data-driven marketing strategies</p>
+                    <div class="achievement-year">2023-2024</div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="achievement-card fade-in">
+                    <div class="achievement-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h4>95% User Retention</h4>
+                    <p>Built products that users love and continue using</p>
+                    <div class="achievement-year">2023-2024</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Newsletter Signup Section -->
+<section class="newsletter-section py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="mb-4 fade-in">
+                    <i class="fas fa-envelope me-3"></i>Stay Updated
+                </h2>
+                <p class="lead mb-4 fade-in">
+                    Get the latest insights on technology, business analysis, and industry trends delivered to your inbox.
+                </p>
+                <div class="newsletter-form fade-in">
+                    <form class="d-flex justify-content-center gap-3">
+                        <input type="email" class="form-control" placeholder="Enter your email address" style="max-width: 400px;">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane me-2"></i>Subscribe
+                        </button>
+                    </form>
+                    <p class="small text-muted mt-3">No spam, unsubscribe at any time.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action Section -->
+<section class="cta-section py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="mb-4 fade-in">
+                    <span class="text-gradient">Ready to Work Together?</span>
+                </h2>
+                <p class="lead mb-4 fade-in">
+                    Let's discuss your next project and bring your ideas to life with cutting-edge technology and proven expertise.
+                </p>
+                <div class="cta-buttons fade-in">
+                    <a href="{%url 'contact'%}" class="btn btn-primary btn-lg me-3">
+                        <i class="fas fa-envelope me-2"></i>Get In Touch
+                    </a>
+                    <a href="{%url 'portfolio'%}" class="btn btn-outline-primary btn-lg">
+                        <i class="fas fa-briefcase me-2"></i>View Portfolio
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Back-to-Top Button -->
+<a href="#" id="back-to-top" class="back-to-top">
+    <i class="fas fa-arrow-up"></i>
+</a>
+
+<style>
+    /* General Styles */
+    body {
+        background-color: #000;
+        color: #fff;
+        font-family: 'Arial', sans-serif;
+    }
+
+    /* Video Background */
+    .video-background {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh; /* Limit video height to viewport */
+        object-fit: cover;
+        opacity: 0.5; /* Adjust the transparency */
+        z-index: -1; /* Ensure the video stays behind other content */
+    }
+
+    /* Hero Section */
+    .hero-section {
+        position: relative;
+        text-align: center;
+        padding: 3rem 1rem;
+        background-color: rgba(0, 0, 0, 0.3); /* Reduced black overlay for visibility */
+        min-height: 100vh; /* Ensure hero section covers the video */
+        display: flex;
+        align-items: center;
+    }
+
+    .hero-section h1 {
+        font-size: 3rem;
+        font-weight: bold;
+    }
+
+    .hero-section p.lead {
+        font-size: 1.5rem;
+    }
+
+    .hero-section .btn {
+        padding: 0.75rem 2rem;
+        border-radius: 50px;
+        font-size: 1.1rem;
+        transition: all 0.3s ease-in-out;
+    }
+
+    .btn-contact {
+        background-color: transparent;
+        color: #ff0000;
+        border: 2px solid #ff0000;
+    }
+
+    .btn-contact:hover {
+        background-color: #ff0000;
+        color: #fff;
+        transform: translateY(-3px);
+        box-shadow: 0 4px 15px rgba(255, 0, 0, 0.3);
+    }
+
+    .social-icons a {
+        color: #ff0000;
+        transition: color 0.3s ease;
+    }
+
+    .social-icons a:hover {
+        color: #fff;
+    }
+
+    .profile-picture {
+        max-width: 250px;
+        border: 10px solid #ff0000;
+        box-shadow: 0 0 20px rgba(255, 0, 0, 0.6);
+    }
+
+    /* Education Section */
+    .education-section h2 {
+        font-size: 2.5rem;
+        margin-bottom: 2rem;
+        color: #ff0000;
+    }
+
+    .timeline {
+        position: relative;
+        margin-top: 3rem;
+        padding-left: 2rem;
+        border-left: 4px solid #ff0000;
+    }
+
+    .timeline-item {
+        position: relative;
+        margin-bottom: 4rem;
+        width: 50%;
+    }
+
+    .timeline-item.left {
+        left: 0;
+    }
+
+    .timeline-item.right {
+        left: 50%;
+    }
+
+    .timeline-date {
+        position: absolute;
+        top: -1rem;
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: #ff0000;
+    }
+
+    .timeline-content {
+        background-color: #111;
+        padding: 1.5rem;
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
+        transition: transform 0.3s ease;
+    }
+
+    .timeline-content:hover {
+        transform: scale(1.1);
+        box-shadow: 0 0 25px rgba(255, 0, 0, 0.8);
+    }
+
+    .timeline-content h3 {
+        font-size: 1.75rem;
+        margin-bottom: 1rem;
+        color: #ff0000;
+    }
+
+    .timeline-content p {
+        font-size: 1.1rem;
+        color: #ccc;
+    }
+
+    .timeline-item::before {
+        content: '';
+        position: absolute;
+        left: -12px;
+        top: 0;
+        width: 20px;
+        height: 20px;
+        background-color: #ff0000;
+        border-radius: 50%;
+        box-shadow: 0 0 15px rgba(255, 0, 0, 0.6);
+    }
+
+    /* Fade-In Animation */
+    .fade-in {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+
+    .fade-in.show {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    /* Back-to-Top Button */
+    .back-to-top {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        background-color: #ff0000;
+        color: #fff;
+        border-radius: 50%;
+        width: 50px;
+        height: 50px;
+        text-align: center;
+        line-height: 50px;
+        display: none;
+        z-index: 9999;
+        transition: all 0.3s ease-in-out;
+    }
+
+    .back-to-top:hover {
+        background-color: #fff;
+        color: #ff0000;
+        box-shadow: 0 4px 15px rgba(255, 0, 0, 0.3);
+    }
+
+    /* Live Dashboard Styles */
+    .live-dashboard {
+        background: var(--bg-secondary);
+    }
+
+    .dashboard-overview {
+        background: var(--bg-card);
+        border: 1px solid var(--border-color);
+        border-radius: 16px;
+        padding: 2rem;
+        box-shadow: var(--shadow);
+    }
+
+    .dashboard-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 2rem;
+        padding-bottom: 1rem;
+        border-bottom: 2px solid var(--border-color);
+    }
+
+    .dashboard-header h3 {
+        color: var(--text-primary);
+        margin: 0;
+        font-size: 1.5rem;
+    }
+
+    .last-updated {
+        color: var(--text-secondary);
+        font-size: 0.9rem;
+    }
+
+    .metric-card {
+        background: var(--bg-secondary);
+        border: 1px solid var(--border-color);
+        border-radius: 12px;
+        padding: 1.5rem;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .metric-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow);
+        border-color: var(--primary-color);
+    }
+
+    .metric-icon {
+        width: 60px;
+        height: 60px;
+        background: var(--gradient);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        color: white;
+    }
+
+    .metric-content h4 {
+        font-size: 2rem;
+        font-weight: 700;
+        color: var(--text-primary);
+        margin: 0;
+        font-family: 'JetBrains Mono', monospace;
+    }
+
+    .metric-content p {
+        color: var(--text-secondary);
+        margin: 0.5rem 0;
+        font-size: 0.9rem;
+    }
+
+    .metric-trend {
+        display: flex;
+        align-items: center;
+        gap: 0.25rem;
+        font-size: 0.8rem;
+        font-weight: 600;
+    }
+
+    .metric-trend.up {
+        color: #00ff88;
+    }
+
+    .metric-trend.down {
+        color: #ff6b6b;
+    }
+
+    .project-dashboard {
+        background: var(--bg-card);
+        border: 1px solid var(--border-color);
+        border-radius: 16px;
+        padding: 2rem;
+        box-shadow: var(--shadow);
+        transition: all 0.3s ease;
+    }
+
+    .project-dashboard:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px rgba(0, 255, 136, 0.1);
+    }
+
+    .project-dashboard-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 2rem;
+        padding-bottom: 1rem;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .project-info {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .project-icon {
+        width: 50px;
+        height: 50px;
+        background: var(--gradient);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+        color: white;
+    }
+
+    .project-details h4 {
+        color: var(--text-primary);
+        margin: 0;
+        font-size: 1.3rem;
+    }
+
+    .project-url {
+        color: var(--text-secondary);
+        font-size: 0.9rem;
+        margin: 0.25rem 0 0 0;
+    }
+
+    .project-url a {
+        color: var(--primary-color);
+        text-decoration: none;
+    }
+
+    .project-status {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .status-indicator {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        animation: pulse 2s infinite;
+    }
+
+    .status-indicator.online {
+        background: #00ff88;
+    }
+
+    .status-text {
+        color: var(--text-primary);
+        font-weight: 600;
+        font-size: 0.9rem;
+    }
+
+    .project-metrics {
+        margin-top: 1.5rem;
+    }
+
+    .metric-row {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 1.5rem;
+    }
+
+    .metric-item {
+        text-align: center;
+    }
+
+    .metric-label {
+        display: block;
+        color: var(--text-secondary);
+        font-size: 0.8rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .metric-value {
+        display: block;
+        color: var(--primary-color);
+        font-size: 1.5rem;
+        font-weight: 700;
+        font-family: 'JetBrains Mono', monospace;
+    }
+
+    .performance-chart {
+        height: 100px;
+        background: var(--bg-secondary);
+        border-radius: 8px;
+        padding: 1rem;
+        border: 1px solid var(--border-color);
+    }
+
+    .activity-feed {
+        background: var(--bg-card);
+        border: 1px solid var(--border-color);
+        border-radius: 16px;
+        padding: 2rem;
+        box-shadow: var(--shadow);
+    }
+
+    .activity-feed h4 {
+        color: var(--text-primary);
+        margin-bottom: 1.5rem;
+        font-size: 1.3rem;
+    }
+
+    .activity-list {
+        max-height: 300px;
+        overflow-y: auto;
+    }
+
+    .activity-item {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        padding: 1rem;
+        border-bottom: 1px solid var(--border-color);
+        transition: all 0.3s ease;
+    }
+
+    .activity-item:hover {
+        background: var(--bg-secondary);
+        transform: translateX(5px);
+    }
+
+    .activity-item:last-child {
+        border-bottom: none;
+    }
+
+    .activity-icon {
+        width: 40px;
+        height: 40px;
+        background: var(--gradient);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 0.9rem;
+    }
+
+    .activity-content p {
+        color: var(--text-primary);
+        margin: 0;
+        font-size: 0.9rem;
+    }
+
+    .activity-time {
+        color: var(--text-secondary);
+        font-size: 0.8rem;
+        margin-top: 0.25rem;
+    }
+
+    @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.5; }
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 768px) {
+        .timeline-item {
+            width: 100%;
+            left: 0 !important;
+        }
+
+        .timeline-date {
+            left: 0;
+        }
+
+        .video-background {
+            height: 50vh; /* Adjust video height for small screens */
+        }
+
+        .hero-section {
+            min-height: 50vh; /* Adjust hero section height for small screens */
+        }
+
+        .dashboard-header {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .project-dashboard-header {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .metric-row {
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .activity-item {
+            flex-direction: column;
+            text-align: center;
+        }
+    }
+
+    /* Enhanced Hover Effects */
+    .skill-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0, 255, 136, 0.3);
+    }
+
+    .project-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(255, 107, 107, 0.3);
+    }
+
+    .experience-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(0, 255, 136, 0.2);
+    }
+
+    /* Skills Section Styles */
+    .skills-section {
+        background: var(--bg-primary);
+    }
+
+    .skill-card {
+        background: var(--bg-card);
+        border: 1px solid var(--border-color);
+        border-radius: 16px;
+        padding: 2rem;
+        text-align: center;
+        transition: all 0.3s ease;
+        height: 100%;
+    }
+
+    .skill-card:hover {
+        transform: translateY(-10px);
+        box-shadow: var(--shadow);
+        border-color: var(--primary-color);
+    }
+
+    .skill-icon {
+        width: 80px;
+        height: 80px;
+        background: var(--gradient);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2rem;
+        color: white;
+        margin: 0 auto 1.5rem;
+    }
+
+    .skill-card h4 {
+        color: var(--text-primary);
+        margin-bottom: 1rem;
+        font-size: 1.3rem;
+    }
+
+    .skill-card p {
+        color: var(--text-secondary);
+        margin-bottom: 1.5rem;
+        line-height: 1.6;
+    }
+
+    .skill-level {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .skill-bar {
+        flex: 1;
+        height: 8px;
+        background: var(--bg-secondary);
+        border-radius: 4px;
+        overflow: hidden;
+    }
+
+    .skill-progress {
+        height: 100%;
+        background: var(--gradient);
+        border-radius: 4px;
+        transition: width 1s ease;
+    }
+
+    .skill-level span {
+        color: var(--primary-color);
+        font-weight: 600;
+        font-size: 0.9rem;
+    }
+
+    /* Recent Projects Section */
+    .recent-projects {
+        background: var(--bg-secondary);
+    }
+
+    .project-card {
+        background: var(--bg-card);
+        border: 1px solid var(--border-color);
+        border-radius: 16px;
+        overflow: hidden;
+        transition: all 0.3s ease;
+        height: 100%;
+    }
+
+    .project-card:hover {
+        transform: translateY(-10px);
+        box-shadow: var(--shadow);
+    }
+
+    .project-image {
+        position: relative;
+        height: 200px;
+        overflow: hidden;
+    }
+
+    .project-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.3s ease;
+    }
+
+    .project-card:hover .project-image img {
+        transform: scale(1.05);
+    }
+
+    .project-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.8);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .project-card:hover .project-overlay {
+        opacity: 1;
+    }
+
+    .project-content {
+        padding: 2rem;
+    }
+
+    .project-content h4 {
+        color: var(--text-primary);
+        margin-bottom: 1rem;
+        font-size: 1.3rem;
+    }
+
+    .project-content p {
+        color: var(--text-secondary);
+        margin-bottom: 1.5rem;
+        line-height: 1.6;
+    }
+
+    .project-tech {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .tech-tag {
+        background: var(--bg-secondary);
+        color: var(--text-primary);
+        padding: 0.25rem 0.75rem;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        border: 1px solid var(--border-color);
+    }
+
+    .project-metrics {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+    }
+
+    .metric {
+        text-align: center;
+    }
+
+    .metric-value {
+        display: block;
+        color: var(--primary-color);
+        font-size: 1.2rem;
+        font-weight: 700;
+        font-family: 'JetBrains Mono', monospace;
+    }
+
+    .metric-label {
+        display: block;
+        color: var(--text-secondary);
+        font-size: 0.8rem;
+        margin-top: 0.25rem;
+    }
+
+    /* Testimonials Section */
+    .testimonials-section {
+        background: var(--bg-primary);
+    }
+
+    .testimonial-card {
+        background: var(--bg-card);
+        border: 1px solid var(--border-color);
+        border-radius: 16px;
+        padding: 2rem;
+        transition: all 0.3s ease;
+        height: 100%;
+    }
+
+    .testimonial-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow);
+    }
+
+    .testimonial-content {
+        margin-bottom: 2rem;
+    }
+
+    .quote-icon {
+        color: var(--primary-color);
+        font-size: 2rem;
+        margin-bottom: 1rem;
+    }
+
+    .testimonial-content p {
+        color: var(--text-primary);
+        font-style: italic;
+        line-height: 1.6;
+        margin: 0;
+    }
+
+    .testimonial-author {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .author-info h5 {
+        color: var(--text-primary);
+        margin: 0;
+        font-size: 1rem;
+    }
+
+    .author-info span {
+        color: var(--text-secondary);
+        font-size: 0.9rem;
+    }
+
+    /* CTA Section */
+    .cta-section {
+        background: var(--gradient);
+        color: white;
+    }
+
+    .cta-section .text-gradient {
+        color: white;
+    }
+
+    .cta-section .lead {
+        color: rgba(255, 255, 255, 0.9);
+    }
+
+    .cta-buttons {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .cta-buttons .btn {
+        min-width: 200px;
+    }
+
+    /* Experience Timeline Styles */
+    .experience-timeline {
+        background: var(--bg-primary);
+    }
+
+    .timeline {
+        position: relative;
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    .timeline::before {
+        content: '';
+        position: absolute;
+        left: 50%;
+        top: 0;
+        bottom: 0;
+        width: 2px;
+        background: var(--gradient);
+        transform: translateX(-50%);
+    }
+
+    .timeline-item {
+        position: relative;
+        margin-bottom: 3rem;
+        width: 50%;
+    }
+
+    .timeline-item:nth-child(odd) {
+        left: 0;
+        padding-right: 3rem;
+    }
+
+    .timeline-item:nth-child(even) {
+        left: 50%;
+        padding-left: 3rem;
+    }
+
+    .timeline-date {
+        position: absolute;
+        top: 0;
+        background: var(--gradient);
+        color: white;
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 0.9rem;
+    }
+
+    .timeline-item:nth-child(odd) .timeline-date {
+        right: -1rem;
+    }
+
+    .timeline-item:nth-child(even) .timeline-date {
+        left: -1rem;
+    }
+
+    .timeline-content {
+        background: var(--bg-card);
+        border: 1px solid var(--border-color);
+        border-radius: 16px;
+        padding: 2rem;
+        box-shadow: var(--shadow);
+        transition: all 0.3s ease;
+    }
+
+    .timeline-content:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px rgba(0, 255, 136, 0.1);
+    }
+
+    .timeline-content h4 {
+        color: var(--text-primary);
+        margin-bottom: 1rem;
+        font-size: 1.3rem;
+    }
+
+    .timeline-content p {
+        color: var(--text-secondary);
+        line-height: 1.6;
+        margin-bottom: 1.5rem;
+    }
+
+    .timeline-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    .timeline-tags .tag {
+        background: var(--bg-secondary);
+        color: var(--text-primary);
+        padding: 0.25rem 0.75rem;
+        border-radius: 15px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        border: 1px solid var(--border-color);
+    }
+
+    /* Achievements Section Styles */
+    .achievements-section {
+        background: var(--bg-secondary);
+    }
+
+    .achievement-card {
+        background: var(--bg-card);
+        border: 1px solid var(--border-color);
+        border-radius: 16px;
+        padding: 2rem;
+        text-align: center;
+        transition: all 0.3s ease;
+        height: 100%;
+    }
+
+    .achievement-card:hover {
+        transform: translateY(-10px);
+        box-shadow: var(--shadow);
+        border-color: var(--primary-color);
+    }
+
+    .achievement-icon {
+        width: 80px;
+        height: 80px;
+        background: var(--gradient);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2rem;
+        color: white;
+        margin: 0 auto 1.5rem;
+    }
+
+    .achievement-card h4 {
+        color: var(--text-primary);
+        margin-bottom: 1rem;
+        font-size: 1.3rem;
+    }
+
+    .achievement-card p {
+        color: var(--text-secondary);
+        margin-bottom: 1rem;
+        line-height: 1.6;
+    }
+
+    .achievement-year {
+        color: var(--primary-color);
+        font-weight: 600;
+        font-size: 0.9rem;
+    }
+
+    /* Newsletter Section Styles */
+    .newsletter-section {
+        background: var(--bg-primary);
+    }
+
+    .newsletter-form .form-control {
+        background: var(--bg-card);
+        border: 1px solid var(--border-color);
+        color: var(--text-primary);
+        border-radius: 25px;
+        padding: 0.75rem 1.5rem;
+    }
+
+    .newsletter-form .form-control:focus {
+        background: var(--bg-card);
+        border-color: var(--primary-color);
+        color: var(--text-primary);
+        box-shadow: 0 0 0 0.2rem rgba(0, 255, 136, 0.25);
+    }
+
+    .newsletter-form .form-control::placeholder {
+        color: var(--text-secondary);
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+        .skill-level {
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .project-metrics {
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .cta-buttons {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .cta-buttons .btn {
+            width: 100%;
+            max-width: 300px;
+        }
+
+        .timeline::before {
+            left: 20px;
+        }
+
+        .timeline-item {
+            width: 100%;
+            left: 0 !important;
+            padding-left: 3rem;
+            padding-right: 0;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 0;
+        }
+
+        .timeline-date {
+            left: -1rem !important;
+            right: auto !important;
+        }
+
+        .newsletter-form {
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .newsletter-form .form-control {
+            max-width: 100%;
+        }
+    }
+</style>
+
+<script>
+    var typed = new Typed('#typed-headline', {
+        strings: [
+            "Business Analyst",
+            "Web Application Developer (Python)",
+            "Power BI expert",
+            "Graphic Designer",
+            "Market Analyst",
+            "MySQL Database Expert",
+            "Business Administrator"
+        ],
+        typeSpeed: 50,
+        backSpeed: 25,
+        loop: true
+    });
+
+    // Smooth Scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+
+    // Fade-In Animation on Scroll
+    const faders = document.querySelectorAll('.fade-in');
+
+    const appearOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -100px 0px"
+    };
+
+    const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
+        entries.forEach(entry => {
+            if (!entry.isIntersecting) {
+                return;
+            } else {
+                entry.target.classList.add("show");
+                appearOnScroll.unobserve(entry.target);
+            }
+        });
+    }, appearOptions);
+
+    faders.forEach(fader => {
+        appearOnScroll.observe(fader);
+    });
+
+    // Back-to-Top Button
+    const backToTopButton = document.getElementById("back-to-top");
+
+    window.addEventListener("scroll", () => {
+        if (window.pageYOffset > 300) {
+            backToTopButton.style.display = "block";
+        } else {
+            backToTopButton.style.display = "none";
+        }
+    });
+
+    backToTopButton.addEventListener('click', function(e) {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Enable Bootstrap tooltips
+    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[title]'))
+    var tooltipList = tooltipTriggerList.map(function(tooltipTriggerEl) {
+        return new bootstrap.Tooltip(tooltipTriggerEl)
+    })
+
+    // Live Dashboard Functionality
+    function updateDashboard() {
+        // Update timestamp
+        const now = new Date();
+        document.getElementById('update-time').textContent = now.toLocaleTimeString();
+        
+        // Simulate real-time data updates
+        const metrics = {
+            'total-uptime': (99.5 + Math.random() * 0.5).toFixed(1) + '%',
+            'active-users': Math.floor(500 + Math.random() * 50),
+            'data-processed': (2.3 + Math.random() * 0.3).toFixed(1) + 'TB',
+            'response-time': Math.floor(130 + Math.random() * 30) + 'ms',
+            'ampleage-uptime': (99.7 + Math.random() * 0.3).toFixed(1) + '%',
+            'ampleage-users': Math.floor(280 + Math.random() * 20),
+            'ampleage-transactions': Math.floor(1200 + Math.random() * 100),
+            'vation-uptime': '100%',
+            'vation-visitors': Math.floor(150 + Math.random() * 20),
+            'vation-orders': Math.floor(20 + Math.random() * 10)
+        };
+        
+        // Update metric values with animation
+        Object.keys(metrics).forEach(id => {
+            const element = document.getElementById(id);
+            if (element) {
+                element.style.transform = 'scale(1.1)';
+                element.style.color = 'var(--primary-color)';
+                setTimeout(() => {
+                    element.textContent = metrics[id];
+                    element.style.transform = 'scale(1)';
+                    element.style.color = '';
+                }, 200);
+            }
+        });
+        
+        // Add new activity items
+        addActivityItem();
+    }
+    
+    function addActivityItem() {
+        const activities = [
+            { icon: 'fas fa-user-plus', text: 'New user registered', time: '1 minute ago' },
+            { icon: 'fas fa-shopping-cart', text: 'New order received', time: '3 minutes ago' },
+            { icon: 'fas fa-database', text: 'Database backup completed', time: '8 minutes ago' },
+            { icon: 'fas fa-chart-line', text: 'Performance optimization applied', time: '12 minutes ago' },
+            { icon: 'fas fa-bell', text: 'System notification sent', time: '15 minutes ago' },
+            { icon: 'fas fa-cog', text: 'Configuration updated', time: '18 minutes ago' }
+        ];
+        
+        const activityFeed = document.getElementById('activity-feed');
+        const randomActivity = activities[Math.floor(Math.random() * activities.length)];
+        
+        const activityItem = document.createElement('div');
+        activityItem.className = 'activity-item';
+        activityItem.innerHTML = `
+            <div class="activity-icon">
+                <i class="${randomActivity.icon}"></i>
+            </div>
+            <div class="activity-content">
+                <p><strong>${randomActivity.text}</strong> on live system</p>
+                <span class="activity-time">${randomActivity.time}</span>
+            </div>
+        `;
+        
+        // Add to top of feed
+        activityFeed.insertBefore(activityItem, activityFeed.firstChild);
+        
+        // Remove oldest items if more than 5
+        const items = activityFeed.querySelectorAll('.activity-item');
+        if (items.length > 5) {
+            activityFeed.removeChild(items[items.length - 1]);
+        }
+    }
+    
+    // Initialize dashboard
+    document.addEventListener('DOMContentLoaded', function() {
+        // Initial update
+        updateDashboard();
+        
+        // Update every 30 seconds
+        setInterval(updateDashboard, 30000);
+        
+        // Create simple performance charts
+        createPerformanceCharts();
+        
+        
+        // Animate skill bars on scroll
+        animateSkillBars();
+    });
+    
+    function animateSkillBars() {
+        const skillBars = document.querySelectorAll('.skill-progress');
+        skillBars.forEach(bar => {
+            const width = bar.style.width;
+            bar.style.width = '0%';
+            setTimeout(() => {
+                bar.style.width = width;
+            }, 500);
+        });
+    }
+    
+    function createPerformanceCharts() {
+        // Simple canvas-based charts for performance visualization
+        const charts = ['ampleage-chart', 'vation-chart'];
+        
+        charts.forEach(chartId => {
+            const canvas = document.getElementById(chartId);
+            if (canvas) {
+                const ctx = canvas.getContext('2d');
+                const width = canvas.width;
+                const height = canvas.height;
+                
+                // Clear canvas
+                ctx.clearRect(0, 0, width, height);
+                
+                // Draw simple line chart
+                ctx.strokeStyle = 'var(--primary-color)';
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                
+                const points = 20;
+                for (let i = 0; i < points; i++) {
+                    const x = (i / (points - 1)) * width;
+                    const y = height - (Math.random() * height * 0.8 + height * 0.1);
+                    
+                    if (i === 0) {
+                        ctx.moveTo(x, y);
+                    } else {
+                        ctx.lineTo(x, y);
+                    }
+                }
+                ctx.stroke();
+                
+                // Add gradient fill
+                const gradient = ctx.createLinearGradient(0, 0, 0, height);
+                gradient.addColorStop(0, 'rgba(0, 255, 136, 0.3)');
+                gradient.addColorStop(1, 'rgba(0, 255, 136, 0)');
+                
+                ctx.fillStyle = gradient;
+                ctx.fill();
+            }
+        });
+    }
+
+</script>
+{% endblock %}

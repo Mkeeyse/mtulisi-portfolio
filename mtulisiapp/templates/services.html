@@ -1,0 +1,269 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Portfolio - Mtulisi Kurera{% endblock %}
+
+{% block content %}
+<section class="container portfolio-section my-5">
+    <br/><br/><br/>
+    <h2 class="text-center text-white mb-5">Portfolio</h2>
+
+    <!-- PEZM Furniture Company Management System -->
+    <div class="project mb-5 fade-in">
+        <h3 class="text-center text-red mb-4">PEZM Furniture Company Management System</h3>
+        <div class="project-background">
+            <p>The furniture industry in Zimbabwe faces challenges due to the lack of an integrated company management system. I worked with PEZM Furniture to collect requirements and build a comprehensive company management system. The development process included requirement gathering, modeling, setting timelines, and starting development.</p>
+        </div>
+
+        <div class="project-details">
+            <h4>Manager Dashboard</h4>
+            <ul>
+                <li>Inventory management</li>
+                <li>Branch inventory management</li>
+                <li>Laybye management</li>
+                <li>Multi-currency management</li>
+            </ul>
+
+            <h4>POS</h4>
+            <ul>
+                <li>Stock taking</li>
+                <li>Multi-currency management</li>
+                <li>Branch inventory management at branch level</li>
+                <li>Branch laybye management</li>
+                <li>End-of-day management</li>
+                <li>Requisition management</li>
+            </ul>
+
+            <h4>Accountant</h4>
+            <ul>
+                <li>Chart of accounts development</li>
+                <li>Currency and exchange rate management</li>
+                <li>Invoice management (sales/purchases)</li>
+                <li>Payment management</li>
+                <li>Expenses management</li>
+                <li>Depreciation management</li>
+                <li>Reports (Income statement, Balance sheet, all ledger accounts)</li>
+            </ul>
+
+            <h4>HR</h4>
+            <ul>
+                <li>Payroll management</li>
+                <li>Employee clocking management</li>
+                <li>Leave management</li>
+                <li>Payslip management</li>
+                <li>Employee enrollment management</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Vation Roofing -->
+    <div class="project mb-5 fade-in">
+        <h3 class="text-center text-red mb-4">Vation Roofing</h3>
+        <div class="project-background">
+            <p>Vation Roofing required a dynamic e-commerce website for adding products, projects, blogs, and a hero page. Additionally, I developed a customer management app using Django and Flutter, with features for customer classification (Leads, Prospect, and Customer data management). The app also integrates Twilio API for Bulk SMS functionality.</p>
+        </div>
+
+        <div class="project-details">
+            <h4>E-commerce Website</h4>
+            <ul>
+                <li>Dynamic product, project, and blog management</li>
+                <li>Hero page management</li>
+            </ul>
+
+            <h4>Customer Management App</h4>
+            <ul>
+                <li>Customer classification (Leads, Prospect, Customer data management)</li>
+                <li>Bulk SMS functionality using Twilio API</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Graphic Design -->
+    <div class="project mb-5 fade-in">
+        <h3 class="text-center text-red mb-4">Graphic Design</h3>
+        <div class="project-background">
+            <p>I have created several graphic design projects, including church fliers, banners, business cards, presentations, company portfolios, and marketing videos.</p>
+        </div>
+
+        <div class="project-details">
+            <ul>
+                <li>Church fliers</li>
+                <li>Banners</li>
+                <li>Business cards</li>
+                <li>Presentations</li>
+                <li>Company portfolios</li>
+                <li>Marketing videos</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Business Analyst -->
+    <div class="project mb-5 fade-in">
+        <h3 class="text-center text-red mb-4">Business Analyst</h3>
+        <div class="project-background">
+            <p>As a Business Analyst, I have documented e-commerce systems for several companies in Zimbabwe. Additionally, I worked on the Zimplats IoT application and the Country Club Subscription app.</p>
+        </div>
+
+        <div class="project-details">
+            <ul>
+                <li>Documented e-commerce systems for several companies</li>
+                <li>Zimplats IoT application</li>
+                <li>Country Club Subscription app</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Back-to-Top Button -->
+<a href="#" id="back-to-top" class="back-to-top">
+    <i class="fas fa-arrow-up"></i>
+</a>
+
+<style>
+    .portfolio-section {
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+    }
+
+    .text-red {
+        color: #ff0000;
+    }
+
+    .project {
+        background-color: #111;
+        padding: 1.5rem;
+        border-radius: 10px;
+        box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+        margin-bottom: 2rem;
+    }
+
+    .project-background p {
+        font-size: 1.2rem;
+        margin-bottom: 1rem;
+        line-height: 1.6;
+        color: #ccc;
+    }
+
+    .project-details {
+        margin-top: 1rem;
+    }
+
+    .project-details h4 {
+        color: #ff0000;
+        font-size: 1.5rem;
+        margin-top: 1rem;
+        margin-bottom: 0.5rem;
+        border-bottom: 2px solid #ff0000;
+        padding-bottom: 0.5rem;
+    }
+
+    .project-details ul {
+        list-style-type: disc;
+        padding-left: 1.5rem;
+        color: #ccc;
+    }
+
+    .project-details ul li {
+        margin-bottom: 0.5rem;
+    }
+
+    /* Fade-In Animation */
+    .fade-in {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity 1s ease-out, transform 1s ease-out;
+    }
+
+    .fade-in.show {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    /* Back-to-Top Button */
+    .back-to-top {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background-color: #ff0000;
+        color: #fff;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        text-align: center;
+        line-height: 40px;
+        display: none;
+        z-index: 9999;
+        transition: all 0.3s ease-in-out;
+    }
+
+    .back-to-top:hover {
+        background-color: #fff;
+        color: #ff0000;
+        box-shadow: 0 4px 10px rgba(255, 0, 0, 0.3);
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 768px) {
+        .project-background p {
+            font-size: 1rem;
+        }
+        .project-details h4 {
+            font-size: 1.25rem;
+        }
+        .project-details ul {
+            padding-left: 1rem;
+        }
+    }
+</style>
+
+<script>
+    // Smooth Scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+
+    // Fade-In Animation on Scroll
+    const faders = document.querySelectorAll('.fade-in');
+
+    const appearOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -100px 0px"
+    };
+
+    const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
+        entries.forEach(entry => {
+            if (!entry.isIntersecting) {
+                return;
+            } else {
+                entry.target.classList.add("show");
+                appearOnScroll.unobserve(entry.target);
+            }
+        });
+    }, appearOptions);
+
+    faders.forEach(fader => {
+        appearOnScroll.observe(fader);
+    });
+
+    // Back-to-Top Button
+    const backToTopButton = document.getElementById("back-to-top");
+
+    window.addEventListener("scroll", () => {
+        if (window.pageYOffset > 300) {
+            backToTopButton.style.display = "block";
+        } else {
+            backToTopButton.style.display = "none";
+        }
+    });
+
+    backToTopButton.addEventListener('click', function(e) {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+</script>
+{% endblock %}

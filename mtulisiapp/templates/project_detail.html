@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>{{ project.title }}</h1>
+<img src="{{ project.image.url }}" alt="{{ project.title }}">
+<p>{{ project.description }}</p>
+<a href="{{ project.project_url }}" target="_blank">View Project</a>
+{% endblock %}
